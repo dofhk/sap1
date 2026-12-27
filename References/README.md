@@ -27,6 +27,8 @@ The number in a PDF filename is its position within a curriculum. For example, *
 
 ## Source inventory
 
+The [Task 15 Word handout](College/25NHOP715-SAP-forecasting.docx) is the lab source for M4 T3. The public copy omits the last editor name in the file properties. All lesson content is unchanged.
+
 | Source | Exact filename | Used in |
 |---|---|---|
 | Curriculum 2 — Native Development | [03_Native_Development_Chapter_01_Web-based_Develeopment_Workbench_Exercise_en.pdf](../References/C2/03_Native_Development_Chapter_01_Web-based_Develeopment_Workbench_Exercise_en.pdf) | M1 T1 |
@@ -44,6 +46,6 @@ The number in a PDF filename is its position within a curriculum. For example, *
 
 The public study copies of Curriculum 1 case study 06 (p. 6) and solution 07 (p. 7) replace the credential examples with study notes. All page numbers are preserved. The handout on forecasting was converted from Word so page numbers stay fixed.
 
-The course mapping lists Curriculum 3, 06_Data_Mining_Chapter_01_Forecasting_Case_Study_en.pdf. Its pages could not be verified. The included three-page forecasting PDF is a rendering of 25NHOP715-SAP-forecasting.docx. The two-page segmentation PDF is a practice example, with no official thresholds supplied.
+Use [the Word handout](../References/College/25NHOP715-SAP-forecasting.docx) for M4 forecasting (Task 15). The PDF has the same three pages. T1 and T2 are separate practice examples based on the college task list. The Word handout covers only T3.
 
 **M5 T2** lists the geocoding exercise on the mapping sheet. For the three standard source-to-sink loads use Curriculum 1 case study pp. 7–8 and solution pp. 9–13. Geocoding itself is M5 T3.

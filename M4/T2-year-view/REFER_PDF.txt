@@ -13,6 +13,8 @@ Pages   2
 Focus   Practice graphical view and single-year check.
 Open    References/College/SAP_M4_Segmentation_Practice.pdf
 
-The course mapping lists Curriculum 3, 06_Data_Mining_Chapter_01_Forecasting_Case_Study_en.pdf. Its pages could not be verified. The included three-page forecasting PDF is a rendering of 25NHOP715-SAP-forecasting.docx. The two-page segmentation PDF is a practice example, with no official thresholds supplied.
+Use 25NHOP715-SAP-forecasting.docx for M4 forecasting (Task 15). The PDF has the same
+three pages. T1 and T2 are separate practice examples based on the college task list.
+The Word handout covers only T3.
 
 Page numbers count the first PDF page as 1. Open paths beginning References/ from the repository root. For a URL, open it in a browser. In GitHub use Download raw file if the PDF preview does not load.

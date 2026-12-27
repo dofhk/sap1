@@ -17,7 +17,9 @@ Pages   1
 Focus   Practice function and worked example. This is a supplementary guide.
 Open    References/College/SAP_M4_Segmentation_Practice.pdf
 
-The course mapping lists Curriculum 3, 06_Data_Mining_Chapter_01_Forecasting_Case_Study_en.pdf. Its pages could not be verified. The included three-page forecasting PDF is a rendering of 25NHOP715-SAP-forecasting.docx. The two-page segmentation PDF is a practice example, with no official thresholds supplied.
+Use 25NHOP715-SAP-forecasting.docx for M4 forecasting (Task 15). The PDF has the same
+three pages. T1 and T2 are separate practice examples based on the college task list.
+The Word handout covers only T3.
 
 ==============================================================================
 
@@ -36,17 +38,22 @@ Pages   2
 Focus   Practice graphical view and single-year check.
 Open    References/College/SAP_M4_Segmentation_Practice.pdf
 
-The course mapping lists Curriculum 3, 06_Data_Mining_Chapter_01_Forecasting_Case_Study_en.pdf. Its pages could not be verified. The included three-page forecasting PDF is a rendering of 25NHOP715-SAP-forecasting.docx. The two-page segmentation PDF is a practice example, with no official thresholds supplied.
+Use 25NHOP715-SAP-forecasting.docx for M4 forecasting (Task 15). The PDF has the same
+three pages. T1 and T2 are separate practice examples based on the college task list.
+The Word handout covers only T3.
 
 ==============================================================================
 
 M4 TASK 3    Forecast sales revenue for the next 12 months
 Curriculum 3 — Data Mining
 
+Word    References/College/25NHOP715-SAP-forecasting.docx
 College handout
 File    25NHOP715-SAP-forecasting.pdf
 Pages   1–3
 Focus   Teacher Task 15. Signature pp. 1–2, history p. 2, parameters pp. 2–3 and CALL p. 3.
 Open    References/College/25NHOP715-SAP-forecasting.pdf
 
-The course mapping lists Curriculum 3, 06_Data_Mining_Chapter_01_Forecasting_Case_Study_en.pdf. Its pages could not be verified. The included three-page forecasting PDF is a rendering of 25NHOP715-SAP-forecasting.docx. The two-page segmentation PDF is a practice example, with no official thresholds supplied.
+Use 25NHOP715-SAP-forecasting.docx for M4 forecasting (Task 15). The PDF has the same
+three pages. T1 and T2 are separate practice examples based on the college task list.
+The Word handout covers only T3.

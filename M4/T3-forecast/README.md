@@ -2,7 +2,9 @@
 
 # M4 T3 · Forecast sales revenue for the next 12 months
 
-**Curriculum 3** · Data Mining
+**[Task 15 in the college Word handout](../../References/College/25NHOP715-SAP-forecasting.docx)** · [PDF pages 1–3](../../References/College/25NHOP715-SAP-forecasting.pdf)
+
+Use Catalog → SQL Console for every step. You only need to read the shared forecast view.
 
 Supply monthly revenue and seven settings to PAL. Look for the final 12 periods in the result.
 
@@ -12,6 +14,10 @@ Supply monthly revenue and seven settings to PAL. Look for the final 12 periods 
 
 - Forecast next year’s sales using triple exponential smoothing.
 - Inspect the PAL procedure, prepare the input and parameter tables and display the forecast.
+
+> **Before copying SQL from the handout**
+>
+> On page 2, write to SALES_REVENUE_TS_PAL in your own schema. Keep the shared gbi-demo view in the FROM clause. On page 3, pass TS_PARAM as the second argument because that is the table you created. Files 05 and 16 already make these corrections.
 
 ## First choose the correct run
 
@@ -45,9 +51,9 @@ ALPHA, BETA and GAMMA tune the level, trend and seasonal component. CYCLE sets a
 
 Run 16. Keep the **?** as the output placeholder. In the tested sample the result had 72 rows with TIME and Forecasted_Revenue. Periods 61–72 are the forecasts following the 60 input months. Do not call all 72 rows future predictions.
 
-## Two handout corrections
+## Check the forecast dates
 
-The example insert targets a faculty schema. These files use the current schema checked in 01. The final handout CALL switches parameter-table names. Here the table created in 07 and passed in 16 is **TS_PARAM** throughout.
+If period 1 is January 2007, period 60 is December 2011. Periods 61 and 72 should correspond to January and December 2012. Use this check only for the 2007–2011 sample.
 
 ## Code and inputs
 
@@ -90,7 +96,7 @@ Triple exponential smoothing accounts for level, trend and seasonality.
 
 - [Forecasting, Task 15 · 1–3](../../References/College/25NHOP715-SAP-forecasting.pdf) — Teacher Task 15. Signature pp. 1–2, history p. 2, parameters pp. 2–3 and CALL p. 3.
 
-The course mapping lists Curriculum 3, 06_Data_Mining_Chapter_01_Forecasting_Case_Study_en.pdf. Its pages could not be verified. The included three-page forecasting PDF is a rendering of 25NHOP715-SAP-forecasting.docx. The two-page segmentation PDF is a practice example, with no official thresholds supplied.
+Use [the Word handout](../../References/College/25NHOP715-SAP-forecasting.docx) for M4 forecasting (Task 15). The PDF has the same three pages. T1 and T2 are separate practice examples based on the college task list. The Word handout covers only T3.
 
 ---
 

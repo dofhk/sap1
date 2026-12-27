@@ -13,7 +13,7 @@ Learn the Global Bike exercises in the classic SAP HANA Web-based Development Wo
 | [M1 · Workbench and tables](M1/) | Find the right screen, inspect demo objects, then create and load three tables. | 2 and 1 | [Text](M1/ALL_TASKS.txt) · [Pages](M1/REFER_PDF.txt) |
 | [M2 · Graph processing](M2/) | Choose an algorithm from the question. All four tasks use Graph Viewer. | 6 | [Text](M2/ALL_TASKS.txt) · [Pages](M2/REFER_PDF.txt) |
 | [M3 · OData, SAPUI5 and modeling](M3/) | Publish a service, build a button, create dimensions and connect them to a sales cube. | 2 and 1 | [Text](M3/ALL_TASKS.txt) · [Pages](M3/REFER_PDF.txt) |
-| [M4 · Segmentation and forecasting](M4/) | Group customers within a year or predict the next 12 months. | 3 and teacher handout | [Text](M4/ALL_TASKS.txt) · [Pages](M4/REFER_PDF.txt) |
+| [M4 · Segmentation and forecasting](M4/) | Forecast 12 months in SQL. Segmentation is extra practice. | [Task 15 handout](References/College/25NHOP715-SAP-forecasting.docx) | [Text](M4/ALL_TASKS.txt) · [Pages](M4/REFER_PDF.txt) |
 | [M5 · Data provisioning and geocoding](M5/) | Read remote files, copy rows into local tables and produce customer coordinates. | 1 | [Text](M5/ALL_TASKS.txt) · [Pages](M5/REFER_PDF.txt) |
 
 ## First lab session
@@ -53,7 +53,7 @@ These prompts are variations for practice. Open any walkthrough for a second ver
 ## Read this before an exam
 
 - **M3**. A successful preview does not guarantee correct totals. Check the current-customer filter and compare revenue by currency.
-- **M4**. The college mapping gives no segmentation thresholds. Tasks 1–2 use an explicitly labeled practice example. For Task 3 the three-page teacher handout and the numbered SQL files cover the lab procedure.
+- **M4**. Start with [Task 15 forecasting](M4/T3-forecast/) and the [16 SQL files](M4/T3-forecast/code/). The Word handout covers this exercise. T1 and T2 are extra practice from the module list.
 - **M5**. The remote CSV route needs a working agent. Demonstrate a real execution and inspect the destination. An existing table alone is insufficient.
 
 Every task has **STEPS.txt** and **REFER_PDF.txt**. Each module also has a single **ALL_TASKS.txt** for printing or revision. The [reference inventory](References/) explains which handouts are original, adapted or supplementary.

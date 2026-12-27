@@ -66,7 +66,7 @@ A table function returns rows that another query or a graphical view can use.
 - [College task list · 1](../../References/College/MODULE%20CURRICULUM%20MAPPING.pdf) — Module 4 Task 1 lists the objective only.
 - [Segmentation practice · 1](../../References/College/SAP_M4_Segmentation_Practice.pdf) — Practice function and worked example. This is a supplementary guide.
 
-The course mapping lists Curriculum 3, 06_Data_Mining_Chapter_01_Forecasting_Case_Study_en.pdf. Its pages could not be verified. The included three-page forecasting PDF is a rendering of 25NHOP715-SAP-forecasting.docx. The two-page segmentation PDF is a practice example, with no official thresholds supplied.
+Use [the Word handout](../../References/College/25NHOP715-SAP-forecasting.docx) for M4 forecasting (Task 15). The PDF has the same three pages. T1 and T2 are separate practice examples based on the college task list. The Word handout covers only T3.
 
 ---
 

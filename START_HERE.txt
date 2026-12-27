@@ -42,6 +42,19 @@ Connect remote files    /    Catalog → Provisioning    /    Remote Sources
 Build an ETL graph    /    Editor → New → Flow Graph    /    Source, sink, mappings and
     task monitor
 
+Where can I make changes?
+-------------------------
+
+Create, edit and activate your own files in Editor → Content → gbi-student-XXX. Create
+SQL tables in GBI_XXX after checking CURRENT_SCHEMA.
+
+Use gbi-demo → WebIDE to inspect a shared model. The forecast reads a shared view
+through _SYS_BIC. Neither exercise requires a change to the demo. Leave sap, sapucc
+and other students’ packages untouched.
+
+If a question asks for a variation on a demo, create your version in your own package.
+Check the path at the top of the editor before saving or deleting anything.
+
 Naming rules that prevent blank results
 ---------------------------------------
 

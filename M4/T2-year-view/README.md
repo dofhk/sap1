@@ -58,7 +58,7 @@ The function calculates a segment per customer-year. The example view chooses wh
 - [College task list · 1](../../References/College/MODULE%20CURRICULUM%20MAPPING.pdf) — Module 4 Task 2 lists the objective only.
 - [Segmentation practice · 2](../../References/College/SAP_M4_Segmentation_Practice.pdf) — Practice graphical view and single-year check.
 
-The course mapping lists Curriculum 3, 06_Data_Mining_Chapter_01_Forecasting_Case_Study_en.pdf. Its pages could not be verified. The included three-page forecasting PDF is a rendering of 25NHOP715-SAP-forecasting.docx. The two-page segmentation PDF is a practice example, with no official thresholds supplied.
+Use [the Word handout](../../References/College/25NHOP715-SAP-forecasting.docx) for M4 forecasting (Task 15). The PDF has the same three pages. T1 and T2 are separate practice examples based on the college task list. The Word handout covers only T3.
 
 ---
 

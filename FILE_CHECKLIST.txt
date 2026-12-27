@@ -52,11 +52,10 @@ Unofficial practice supplement
 References/College/SAP_M4_Segmentation_Practice.pdf
 M4 T1, M4 T2
 
-OPTIONAL MATERIAL STILL TO LOCATE
-The course mapping lists Curriculum 3,
-06_Data_Mining_Chapter_01_Forecasting_Case_Study_en.pdf. Its pages could not be
-verified. The included three-page forecasting PDF is a rendering of
-25NHOP715-SAP-forecasting.docx. The two-page segmentation PDF is a practice example,
-with no official thresholds supplied.
+M4 LAB HANDOUT
+References/College/25NHOP715-SAP-forecasting.docx
+M4 T3    Task 15, pages 1–3. The public copy omits the last editor name in file metadata.
 
-If a dedicated customer segmentation lab sheet is supplied, use it to replace the example rules in M4 T1 and T2. Verify the page numbers in that edition before updating the indexes.
+Use the numbered SQL files for execution. The Word handout uses a faculty schema in
+Step 3 and a different parameter table name in Step 5. T1 and T2 are optional practice
+examples for the two segmentation objectives on the task list.
