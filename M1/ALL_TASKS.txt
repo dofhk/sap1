@@ -1,0 +1,279 @@
+M1   WORKBENCH AND TABLES
+
+Tasks 1–3 use shared examples. Task 4 creates personal tables. For the official data
+load, pause after creating the tables and use M5 Tasks 1–2, then return to verify the
+rows.
+
+Paths to code are relative to the task folders shown below.
+
+FOLDER    M1/T1-workbench
+M1 T1 · Explore the Web-based Development Workbench
+---------------------------------------------------
+
+Curriculum 2 · Native Development
+
+Run a demo dashboard and return to the source files without editing them.
+
+How the question may be asked
+-----------------------------
+
+- Open the sample UI5 application and demonstrate the Editor.
+- How do you switch files, inspect a package and restore the navigation pane?
+
+Open the right app
+------------------
+
+1. Sign in at the lab’s Fiori Launchpad. In Curriculum 2 → Native Development, select
+   SAP HANA Editor. If the Workbench welcome screen opens, choose Editor.
+2. Expand Content in the left tree using the small arrow. Right-click gbi-demo to see
+   the package menu. Dismiss it without changing anything.
+3. Expand gbi-demo → UI5App. Open index.html. Look at the path above the editor,
+   especially if several tabs have the same name.
+4. With the HTML tab active, press the green Run triangle. Allow the new tab for the
+   assigned server. Look for the GBI dashboard and profit and revenue by city.
+
+Demonstrate the Editor
+----------------------
+
+1. Return to Editor. Open .xsaccess alongside index.html. Switch between the two tabs.
+   HTML defines the page and .xsaccess controls application access.
+2. Double-click a tab to hide the tree. Double-click again to restore it.
+3. Save any personal edits first. Right-click index.html → Close Others if asked to
+   leave only the HTML file open.
+
+Check your result
+-----------------
+
+Show the examiner
+
+The demo dashboard in one tab and gbi-demo → UI5App → index.html in the Editor.
+
+If it goes wrong
+
+If the screen shows a Hello World button, you ran the M3 app. Check the package. If
+Run is disabled, select index.html instead of .xsaccess.
+
+How to explain it
+
+Editor works with design files. Catalog lets you inspect the database objects those
+files create.
+
+Open REFER_PDF.txt in this folder for source filenames and page numbers.
+
+
+==============================================================================
+
+FOLDER    M1/T2-table-inspection
+M1 T2 · Inspect a table and display its rows
+--------------------------------------------
+
+Curriculum 1 · Introduction to SAP HANA
+
+Read column definitions first, then show the stored customer records.
+
+How the question may be asked
+-----------------------------
+
+- Display the structure and contents of the demo customer table.
+- What are the data type and size of COUNTRY? Is the table a row store or column
+   store?
+
+Steps
+-----
+
+1. Go to Fiori → Curriculum 1 → SAP HANA Catalog. In the left navigator expand Catalog
+   → GBI_DEMO → Tables.
+2. Locate GBI_DEMO_CUSTOMER. Use the full name, since the schema also contains
+   similarly named objects.
+3. Right-click → Open Definition. Read the Type field above the grid. In Columns,
+   locate COUNTRY and read SQL Data Type and Dim. The exercise uses NVARCHAR(2) and
+   COLUMN storage.
+4. Right-click the same table → Open Content. Point to the customer number, name and
+   city in a single record. Read the row count above the grid.
+5. If asked for an exact count, open the blue SQL icon in Catalog, paste file 01 and
+   click the green triangle. The count value appears inside the single result row.
+
+Check your result
+-----------------
+
+Show the examiner
+
+Show both views. The reference dataset contained 42 customer records. A query
+returning one count row can still report 42 records.
+
+If it goes wrong
+
+Seeing field names and data types means Definition is open. For customer names choose
+Open Content. Clear any active grid filter.
+
+How to explain it
+
+A definition describes the allowed columns and types. Content is the data currently
+stored.
+
+FILES BESIDE THIS GUIDE
+code/01-count-demo-customers.txt
+    SQL Console
+
+Open REFER_PDF.txt in this folder for source filenames and page numbers.
+
+
+==============================================================================
+
+FOLDER    M1/T3-trace-projection
+M1 T3 · Trace the product view to its source
+--------------------------------------------
+
+Curriculum 1 · Introduction to SAP HANA
+
+Inspect an existing calculation view. This is a read-only exercise.
+
+How the question may be asked
+-----------------------------
+
+- Display a calculation view and identify its input table.
+- Trace the product column mappings. Which price field is left out?
+
+Steps
+-----
+
+1. Go to Curriculum 1 → SAP HANA Editor → Content → gbi-demo → WebIDE.
+2. Open GBI_DEMO_PROD_DIM_CV.calculationview. If the canvas is hidden, restore the
+   graphical editor and expand the left diagram.
+3. Click Projection, the box directly below Semantics. Choose Mapping. Expand the
+   source on the left and identify schema GBI_DEMO and table GBI_DEMO_PRODUCT.
+4. Follow the line from PRODUCT on the left to PRODUCT on the right. Repeat for
+   PRODUCT_NAME, PRODUCT_CATEGORY, DIVISION, COLOR, PRODUCT_GROUP and INTERNAL_PRICE.
+5. Find PRICE on the source side. The seven selected fields keep their original names.
+   The selling price is omitted.
+6. Click Semantics → Columns to inspect the output and return to Projection for the
+   demonstration. Leave the shared model unchanged.
+
+Check your result
+-----------------
+
+Show the examiner
+
+Identify the input table, trace one line and name the seven outputs. Show that
+INTERNAL_PRICE is retained.
+
+If it goes wrong
+
+If the screen shows ordinary rows, go to Editor and open the .calculationview file
+itself. If Mapping is absent, select the projection node.
+
+How to explain it
+
+A projection selects fields and can filter rows. Semantics defines how the final
+fields are presented.
+
+Open REFER_PDF.txt in this folder for source filenames and page numbers.
+
+
+==============================================================================
+
+FOLDER    M1/T4-create-and-load
+M1 T4 · Create and populate customer, product and sales tables
+--------------------------------------------------------------
+
+Curriculum 1 · Introduction to SAP HANA
+
+Create three database tables in your own schema, then use the loading method specified
+by the question.
+
+How the question may be asked
+-----------------------------
+
+- Create column-store tables for customer and product master data and sales
+   transactions. Load the sample data.
+- Define the primary keys, load the three CSV files and verify the physical targets.
+
+A. Create one design file per table
+-----------------------------------
+
+1. In Curriculum 1 → Catalog → SQL Console run file 00. Check that the returned schema
+   is your own. Replace XXX in all names and files with your assigned suffix.
+2. Open Editor → Content → gbi-student-XXX. Right-click → New → File. Use the actual
+   SAP name in the code list, without the leading sequence number or final .txt.
+3. Create CUSTOMER_ATTR_XXX.hdbtable from 01. Save and verify activation in the bottom
+   log. Repeat with 02 for PRODUCT_ATTR_XXX.hdbtable and 03 for SALES_XXX.hdbtable.
+4. In Catalog refresh GBI_XXX → Tables. Each table name starts with gbi-student-XXX::.
+   Open Definition and verify these keys.
+
+Table    /    Columns    /    Key    /    Reason
+CUSTOMER_ATTR_XXX    /    7    /    CUSTOMER_NUMBER + VALID_TO    /    Keeps different
+    validity periods
+PRODUCT_ATTR_XXX    /    8    /    PRODUCT    /    One row per product
+SALES_XXX    /    12    /    ORDER_NUMBER + ORDER_ITEM    /    One order can contain
+    multiple items
+
+B. Load the tables
+------------------
+
+1. Run file 04 before any load. If a destination contains records, inspect it before
+   proceeding. Never truncate a shared or graded table.
+2. For the assigned CSV method, follow M5 T1, then M5 T2. Create the virtual sources,
+   map the fields and run three graphs into empty physical targets.
+3. Return here, run 04 again and open each physical table with Open Content. Verify
+   that the dates and customer codes are sensible and the order lines have prices and
+   quantities.
+
+C. Optional demo fallback, only with permission
+-----------------------------------------------
+
+If the agent is down and the instructor allows a demo copy, use files 05–07
+individually for empty targets. Check the table name and the target schema first. Each
+INSERT skips a nonempty destination, including a partial one. The demo source spells
+SALES_ORGANISATION with S. The new target uses Z. These copies support modeling
+practice but cannot prove a CSV graph ran.
+
+Reusing an older package
+------------------------
+
+The existing objects may end in product_attr_XXX and sales_attr_XXX. Quoted
+identifiers are case-sensitive. If those are the populated tables, substitute the
+exact names throughout the queries and the M3 data-source dialogs. Do not create or
+load a second set just to match a filename.
+
+Check your result
+-----------------
+
+Show the examiner
+
+Show the activated definitions, the target contents and evidence of the chosen load.
+One demo snapshot contained 42 customer versions, 105 products and 48,384 sales lines.
+
+If it goes wrong
+
+An activated table with zero rows still needs a load. If the CSV preview reports an
+unavailable agent, resolve access first. If the count query reports an invalid table,
+copy the full case-sensitive name from Catalog.
+
+How to explain it
+
+Master data describes customers and products. A transaction row records one sale line.
+
+Related walkthroughs
+
+- M5 T1 · Connect a remote source and three virtual tables
+- M5 T2 · Load customers, products and sales with flowgraphs
+
+FILES BESIDE THIS GUIDE
+code/00-current-schema.txt
+    SQL Console
+code/01-CUSTOMER_ATTR_XXX.hdbtable.txt
+    Editor → CUSTOMER_ATTR_XXX.hdbtable
+code/02-PRODUCT_ATTR_XXX.hdbtable.txt
+    Editor → PRODUCT_ATTR_XXX.hdbtable
+code/03-SALES_XXX.hdbtable.txt
+    Editor → SALES_XXX.hdbtable
+code/04-check-target-counts.txt
+    SQL Console
+code/05-optional-copy-customers.txt
+    SQL Console
+code/06-optional-copy-products.txt
+    SQL Console
+code/07-optional-copy-sales.txt
+    SQL Console
+
+Open REFER_PDF.txt in this folder for source filenames and page numbers.

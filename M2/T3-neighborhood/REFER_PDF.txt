@@ -1,0 +1,10 @@
+M2 TASK 3    Find the components of a Touring Seat Kit
+Curriculum 6 — Graph Processing
+
+Curriculum 6 — Graph Processing
+File    03_Introduction_to_Graph_Processing_Chapter_02_Graph_Processing_on_SAP_HANA_Exercise_en.pdf
+Pages   4–6
+Focus   Exercise 4. Settings pp. 5–6 and result p. 6.
+Open    References/C6/03_Introduction_to_Graph_Processing_Chapter_02_Graph_Processing_on_SAP_HANA_Exercise_en.pdf
+
+Page numbers count the first PDF page as 1. Open paths beginning References/ from the repository root. For a URL, open it in a browser. In GitHub use Download raw file if the PDF preview does not load.

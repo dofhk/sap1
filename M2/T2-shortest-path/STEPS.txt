@@ -1,0 +1,45 @@
+M2 T2 · Trace rubber to a finished tyre
+---------------------------------------
+
+Curriculum 6 · Graph Processing
+
+Find a route between two specified vertices.
+
+How the question may be asked
+-----------------------------
+
+- Find the shortest production path from rubber to tyre.
+- Use Single Source Shortest Path with RBR00 and TYRE1000.
+
+Steps
+-----
+
+1. Open Fiori → Curriculum 6 → Graph Viewer. Choose GBI_GRAPH.GBI_GRAPH_DEMO. Clear
+   supplier and country filters, then choose Visualize Graph.
+2. Expand Graph Interaction on the right. Select Single Source Shortest Path.
+3. Set Start Vertex to RBR00 (two zeros). Set Target Vertex to TYRE1000 (TYRE with a
+   Y). To select on the graph, use the target icon next to the field and click the
+   vertex.
+4. Leave Weight Column unchanged for this exercise. Click Execute.
+5. Open Result. Read the ordered keys from start to finish. Select a row to highlight
+   the corresponding vertex. Count the edges if asked for an unweighted distance.
+6. After showing the path, click Clear Color.
+
+Check your result
+-----------------
+
+Show the examiner
+
+Point to the rubber start, the highlighted edges, the finished tyre and the ordered
+Result list.
+
+If it goes wrong
+
+If the route is missing, reset filters, check direction and type the IDs again. Use
+the main instruction RBR00, even if a margin note looks shorter.
+
+How to explain it
+
+Without a weight column, the shortest path minimizes the number of edges.
+
+Open REFER_PDF.txt in this folder for source filenames and page numbers.

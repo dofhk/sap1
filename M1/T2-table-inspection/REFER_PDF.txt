@@ -1,0 +1,10 @@
+M1 TASK 2    Inspect a table and display its rows
+Curriculum 1 — Introduction to SAP HANA
+
+Curriculum 1 — Introduction to SAP HANA
+File    03_Introduction_to_SAP_HANA_Chapter_3_Data_Modeling_Exercise_en.pdf
+Pages   1–2
+Focus   p. 1 login, p. 2 Task 2, Open Definition and Open Content.
+Open    References/C1/03_Introduction_to_SAP_HANA_Chapter_3_Data_Modeling_Exercise_en.pdf
+
+Page numbers count the first PDF page as 1. Open paths beginning References/ from the repository root. For a URL, open it in a browser. In GitHub use Download raw file if the PDF preview does not load.

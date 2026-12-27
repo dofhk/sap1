@@ -1,0 +1,22 @@
+M5 TASK 2    Load customers, products and sales with flowgraphs
+Curriculum 1 — Introduction to SAP HANA
+
+Curriculum 1 — Introduction to SAP HANA
+File    06_Introduction_to_SAP_HANA_Chapter_5_Case_Study_en.pdf
+Pages   7–8
+Focus   Three standard loads in Step 2. Use after pp. 5–6.
+Open    References/C1/06_Introduction_to_SAP_HANA_Chapter_5_Case_Study_en.pdf
+
+Curriculum 1 — Introduction to SAP HANA
+File    07_Introduction_to_SAP_HANA_Chapter_5_Case_Study_Solution_en.pdf
+Pages   9–13
+Focus   Create p. 9, customer mapping p. 10, execution p. 11 and product and sales pp. 12–13.
+Open    References/C1/07_Introduction_to_SAP_HANA_Chapter_5_Case_Study_Solution_en.pdf
+
+Curriculum 1 — Introduction to SAP HANA
+File    08_Introduction_to_SAP_HANA_Chapter_5_Geocoding_Exercise_(optional)_en.pdf
+Pages   2–5
+Focus   The mapping sheet names this file for T2. These pages demonstrate the graph shell. Use the case study above for all three loads.
+Open    References/C1/08_Introduction_to_SAP_HANA_Chapter_5_Geocoding_Exercise_(optional)_en.pdf
+
+Page numbers count the first PDF page as 1. Open paths beginning References/ from the repository root. For a URL, open it in a browser. In GitHub use Download raw file if the PDF preview does not load.

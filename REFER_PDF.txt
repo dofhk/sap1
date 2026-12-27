@@ -1,0 +1,249 @@
+SAP HANA    /    CURRICULUM, FILES AND PAGE RANGES
+
+Page numbers count the first PDF page as 1. Open paths beginning References/ from the
+repository root. For a URL, open it in a browser. In GitHub use Download raw file if
+the PDF preview does not load.
+
+M1 TASK 1    Explore the Web-based Development Workbench
+Curriculum 2 — Native Development
+
+Curriculum 2 — Native Development
+File    03_Native_Development_Chapter_01_Web-based_Develeopment_Workbench_Exercise_en.pdf
+Pages   1–5
+Focus   p. 1 opens Editor, p. 2 covers the package menu, p. 3 runs the app and pp. 4–5 cover tabs.
+Open    References/C2/03_Native_Development_Chapter_01_Web-based_Develeopment_Workbench_Exercise_en.pdf
+
+==============================================================================
+
+M1 TASK 2    Inspect a table and display its rows
+Curriculum 1 — Introduction to SAP HANA
+
+Curriculum 1 — Introduction to SAP HANA
+File    03_Introduction_to_SAP_HANA_Chapter_3_Data_Modeling_Exercise_en.pdf
+Pages   1–2
+Focus   p. 1 login, p. 2 Task 2, Open Definition and Open Content.
+Open    References/C1/03_Introduction_to_SAP_HANA_Chapter_3_Data_Modeling_Exercise_en.pdf
+
+==============================================================================
+
+M1 TASK 3    Trace the product view to its source
+Curriculum 1 — Introduction to SAP HANA
+
+Curriculum 1 — Introduction to SAP HANA
+File    03_Introduction_to_SAP_HANA_Chapter_3_Data_Modeling_Exercise_en.pdf
+Pages   3
+Focus   Task 3 opens the product view and asks for its source.
+Open    References/C1/03_Introduction_to_SAP_HANA_Chapter_3_Data_Modeling_Exercise_en.pdf
+
+==============================================================================
+
+M1 TASK 4    Create and populate customer, product and sales tables
+Curriculum 1 — Introduction to SAP HANA
+
+Curriculum 1 — Introduction to SAP HANA
+File    06_Introduction_to_SAP_HANA_Chapter_5_Case_Study_en.pdf
+Pages   2–8
+Focus   Step 1 pp. 2–4, Step 2 pp. 5–8.
+Open    References/C1/06_Introduction_to_SAP_HANA_Chapter_5_Case_Study_en.pdf
+
+Curriculum 1 — Introduction to SAP HANA
+File    07_Introduction_to_SAP_HANA_Chapter_5_Case_Study_Solution_en.pdf
+Pages   1–13
+Focus   Customer pp. 1–2, product pp. 3–4, sales pp. 5–6, remote source pp. 7–8 and graph loads pp. 9–13.
+Open    References/C1/07_Introduction_to_SAP_HANA_Chapter_5_Case_Study_Solution_en.pdf
+
+==============================================================================
+
+M2 TASK 1    Explore a graph and filter suppliers
+Curriculum 6 — Graph Processing
+
+Curriculum 6 — Graph Processing
+File    01_Introduction_to_Graph_Processing_Chapter_01_Introduction_to_Graphs_Exercise_en.pdf
+Pages   4–8
+Focus   Exercise 2. Visualization pp. 4–6, filter pp. 7–8. Optional taxonomy warm-up pp. 1–3.
+Open    References/C6/01_Introduction_to_Graph_Processing_Chapter_01_Introduction_to_Graphs_Exercise_en.pdf
+
+==============================================================================
+
+M2 TASK 2    Trace rubber to a finished tyre
+Curriculum 6 — Graph Processing
+
+Curriculum 6 — Graph Processing
+File    03_Introduction_to_Graph_Processing_Chapter_02_Graph_Processing_on_SAP_HANA_Exercise_en.pdf
+Pages   1–3
+Focus   Exercise 3. The start and target fields are on p. 2. Result and Clear Color are on p. 3.
+Open    References/C6/03_Introduction_to_Graph_Processing_Chapter_02_Graph_Processing_on_SAP_HANA_Exercise_en.pdf
+
+==============================================================================
+
+M2 TASK 3    Find the components of a Touring Seat Kit
+Curriculum 6 — Graph Processing
+
+Curriculum 6 — Graph Processing
+File    03_Introduction_to_Graph_Processing_Chapter_02_Graph_Processing_on_SAP_HANA_Exercise_en.pdf
+Pages   4–6
+Focus   Exercise 4. Settings pp. 5–6 and result p. 6.
+Open    References/C6/03_Introduction_to_Graph_Processing_Chapter_02_Graph_Processing_on_SAP_HANA_Exercise_en.pdf
+
+==============================================================================
+
+M2 TASK 4    Identify supplies affected by a disruption in China
+Curriculum 6 — Graph Processing
+
+Curriculum 6 — Graph Processing
+File    03_Introduction_to_Graph_Processing_Chapter_02_Graph_Processing_on_SAP_HANA_Exercise_en.pdf
+Pages   7–9
+Focus   Exercise 5. V1 and V2 on p. 8, operations and results on p. 9.
+Open    References/C6/03_Introduction_to_Graph_Processing_Chapter_02_Graph_Processing_on_SAP_HANA_Exercise_en.pdf
+
+==============================================================================
+
+M3 TASK 1    Publish the product table as an OData service
+Curriculum 2 — Native Development
+
+Curriculum 2 — Native Development
+File    06_Native_Development_Chapter_02_OData_in_SAP_HANA_Case_Study_en.pdf
+Pages   2–8
+Focus   App and models pp. 2–3, service pp. 4–6, Explorer and metadata pp. 6–7, queries p. 8.
+Open    References/C2/06_Native_Development_Chapter_02_OData_in_SAP_HANA_Case_Study_en.pdf
+
+==============================================================================
+
+M3 TASK 2    Build an MVC Hello World app
+Curriculum 2 — Native Development
+
+Curriculum 2 — Native Development
+File    10_Native_Development_Chapter_03_SAPUI5_Exercise_#2_en.pdf
+Pages   1–9
+Focus   Create scaffold pp. 1–3, XML pp. 3–4, controller pp. 5–6, index p. 7, run pp. 8–9.
+Open    References/C2/10_Native_Development_Chapter_03_SAPUI5_Exercise_#2_en.pdf
+
+==============================================================================
+
+M3 TASK 3    Build customer and product dimensions and a sales cube
+Curriculum 1 — Introduction to SAP HANA
+
+Curriculum 1 — Introduction to SAP HANA
+File    06_Introduction_to_SAP_HANA_Chapter_5_Case_Study_en.pdf
+Pages   9–16
+Focus   Customer pp. 9–11, product pp. 12–13, sales pp. 14–16.
+Open    References/C1/06_Introduction_to_SAP_HANA_Chapter_5_Case_Study_en.pdf
+
+Curriculum 1 — Introduction to SAP HANA
+File    07_Introduction_to_SAP_HANA_Chapter_5_Case_Study_Solution_en.pdf
+Pages   14–29
+Focus   Customer pp. 14–22, product pp. 23–25, cube pp. 26–29. Optional legacy Lumira workaround pp. 29–30.
+Open    References/C1/07_Introduction_to_SAP_HANA_Chapter_5_Case_Study_Solution_en.pdf
+
+==============================================================================
+
+M3 TASK 4    Expose a calculation view through OData
+Curriculum 2 — Native Development
+
+Curriculum 2 — Native Development
+File    06_Native_Development_Chapter_02_OData_in_SAP_HANA_Case_Study_en.pdf
+Pages   9–12
+Focus   Multiple endpoints p. 9, Sales and generated key p. 10, SalesOrders p. 11 and year filter p. 12.
+Open    References/C2/06_Native_Development_Chapter_02_OData_in_SAP_HANA_Case_Study_en.pdf
+
+==============================================================================
+
+M4 TASK 1    Create a customer segmentation table function
+Curriculum 3 — Data Mining
+
+College handout
+File    MODULE CURRICULUM MAPPING.pdf
+Pages   1
+Focus   Module 4 Task 1 lists the objective only.
+Open    References/College/MODULE CURRICULUM MAPPING.pdf
+
+Unofficial practice supplement
+File    SAP_M4_Segmentation_Practice.pdf
+Pages   1
+Focus   Practice function and worked example. This is a supplementary guide.
+Open    References/College/SAP_M4_Segmentation_Practice.pdf
+
+The course mapping lists Curriculum 3, 06_Data_Mining_Chapter_01_Forecasting_Case_Study_en.pdf. Its pages could not be verified. The included three-page forecasting PDF is a rendering of 25NHOP715-SAP-forecasting.docx. The two-page segmentation PDF is a practice example, with no official thresholds supplied.
+
+==============================================================================
+
+M4 TASK 2    Display customer segments for a chosen year
+Curriculum 3 — Data Mining
+
+College handout
+File    MODULE CURRICULUM MAPPING.pdf
+Pages   1
+Focus   Module 4 Task 2 lists the objective only.
+Open    References/College/MODULE CURRICULUM MAPPING.pdf
+
+Unofficial practice supplement
+File    SAP_M4_Segmentation_Practice.pdf
+Pages   2
+Focus   Practice graphical view and single-year check.
+Open    References/College/SAP_M4_Segmentation_Practice.pdf
+
+The course mapping lists Curriculum 3, 06_Data_Mining_Chapter_01_Forecasting_Case_Study_en.pdf. Its pages could not be verified. The included three-page forecasting PDF is a rendering of 25NHOP715-SAP-forecasting.docx. The two-page segmentation PDF is a practice example, with no official thresholds supplied.
+
+==============================================================================
+
+M4 TASK 3    Forecast sales revenue for the next 12 months
+Curriculum 3 — Data Mining
+
+College handout
+File    25NHOP715-SAP-forecasting.pdf
+Pages   1–3
+Focus   Teacher Task 15. Signature pp. 1–2, history p. 2, parameters pp. 2–3 and CALL p. 3.
+Open    References/College/25NHOP715-SAP-forecasting.pdf
+
+The course mapping lists Curriculum 3, 06_Data_Mining_Chapter_01_Forecasting_Case_Study_en.pdf. Its pages could not be verified. The included three-page forecasting PDF is a rendering of 25NHOP715-SAP-forecasting.docx. The two-page segmentation PDF is a practice example, with no official thresholds supplied.
+
+==============================================================================
+
+M5 TASK 1    Connect a remote source and three virtual tables
+Curriculum 1 — Introduction to SAP HANA
+
+Curriculum 1 — Introduction to SAP HANA
+File    06_Introduction_to_SAP_HANA_Chapter_5_Case_Study_en.pdf
+Pages   5–6
+Focus   Step 2, source settings and virtual tables. Adapted p. 6 omits the lab credential.
+Open    References/C1/06_Introduction_to_SAP_HANA_Chapter_5_Case_Study_en.pdf
+
+Curriculum 1 — Introduction to SAP HANA
+File    07_Introduction_to_SAP_HANA_Chapter_5_Case_Study_Solution_en.pdf
+Pages   7–8
+Focus   FileAdapter setup and virtual table creation. Adapted p. 7 omits the lab credential.
+Open    References/C1/07_Introduction_to_SAP_HANA_Chapter_5_Case_Study_Solution_en.pdf
+
+==============================================================================
+
+M5 TASK 2    Load customers, products and sales with flowgraphs
+Curriculum 1 — Introduction to SAP HANA
+
+Curriculum 1 — Introduction to SAP HANA
+File    06_Introduction_to_SAP_HANA_Chapter_5_Case_Study_en.pdf
+Pages   7–8
+Focus   Three standard loads in Step 2. Use after pp. 5–6.
+Open    References/C1/06_Introduction_to_SAP_HANA_Chapter_5_Case_Study_en.pdf
+
+Curriculum 1 — Introduction to SAP HANA
+File    07_Introduction_to_SAP_HANA_Chapter_5_Case_Study_Solution_en.pdf
+Pages   9–13
+Focus   Create p. 9, customer mapping p. 10, execution p. 11 and product and sales pp. 12–13.
+Open    References/C1/07_Introduction_to_SAP_HANA_Chapter_5_Case_Study_Solution_en.pdf
+
+Curriculum 1 — Introduction to SAP HANA
+File    08_Introduction_to_SAP_HANA_Chapter_5_Geocoding_Exercise_(optional)_en.pdf
+Pages   2–5
+Focus   The mapping sheet names this file for T2. These pages demonstrate the graph shell. Use the case study above for all three loads.
+Open    References/C1/08_Introduction_to_SAP_HANA_Chapter_5_Geocoding_Exercise_(optional)_en.pdf
+
+==============================================================================
+
+M5 TASK 3    Geocode customer addresses during ETL
+Curriculum 1 — Introduction to SAP HANA
+
+Curriculum 1 — Introduction to SAP HANA
+File    08_Introduction_to_SAP_HANA_Chapter_5_Geocoding_Exercise_(optional)_en.pdf
+Pages   1–12
+Focus   GPS table pp. 1–2, schema and source pp. 3–4, filter pp. 5–7, Geocode pp. 8–9, sink and Run pp. 9–10, monitoring and results pp. 11–12.
+Open    References/C1/08_Introduction_to_SAP_HANA_Chapter_5_Geocoding_Exercise_(optional)_en.pdf

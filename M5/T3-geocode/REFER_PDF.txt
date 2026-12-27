@@ -1,0 +1,10 @@
+M5 TASK 3    Geocode customer addresses during ETL
+Curriculum 1 — Introduction to SAP HANA
+
+Curriculum 1 — Introduction to SAP HANA
+File    08_Introduction_to_SAP_HANA_Chapter_5_Geocoding_Exercise_(optional)_en.pdf
+Pages   1–12
+Focus   GPS table pp. 1–2, schema and source pp. 3–4, filter pp. 5–7, Geocode pp. 8–9, sink and Run pp. 9–10, monitoring and results pp. 11–12.
+Open    References/C1/08_Introduction_to_SAP_HANA_Chapter_5_Geocoding_Exercise_(optional)_en.pdf
+
+Page numbers count the first PDF page as 1. Open paths beginning References/ from the repository root. For a URL, open it in a browser. In GitHub use Download raw file if the PDF preview does not load.

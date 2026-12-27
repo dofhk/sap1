@@ -1,0 +1,6 @@
+sap.ui.controller("content.Main", {
+  changeText: function (oEvent) {
+    var myButton = oEvent.getSource();
+    myButton.setText("Clicked!");
+  }
+});

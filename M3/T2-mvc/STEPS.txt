@@ -1,0 +1,77 @@
+M3 T2 · Build an MVC Hello World app
+------------------------------------
+
+Curriculum 2 · Native Development
+
+Show a Hello World button. One click should change its text to Clicked!
+
+How the question may be asked
+-----------------------------
+
+- Create an SAPUI5 MVC Hello World application.
+- Place a button in an XML view and change its text on press using a controller.
+
+Build the application shell
+---------------------------
+
+1. In Curriculum 2 → SAP HANA Editor → Content, right-click gbi-student-XXX → New →
+   Package. Use MVCHelloWorld or a fresh assigned practice name.
+2. Right-click MVCHelloWorld → Create Application → Empty application (with XSAccess
+   and XSApp). Keep the generated .xsapp and .xsaccess files.
+3. Keep index.html directly inside MVCHelloWorld. Right-click MVCHelloWorld → New →
+   Package. Name the new package content in lowercase.
+4. Right-click content → New → File twice. Create Main.view.xml and Main.controller.js
+   with a capital M.
+
+Fill three files
+----------------
+
+1. File 01 goes into index.html. It loads SAPUI5, registers content and places the
+   view at uiArea. Use the complete file in a fresh app. If you use Insert Snippet →
+   Empty UI5 frame, keep just one bootstrap, use sap.m and retain your server’s
+   working core script path.
+2. File 02 goes into content/Main.view.xml. The view declares the button. The press
+   property names the event handler.
+3. File 03 goes into content/Main.controller.js. The controller gets the button that
+   fired the event and calls setText on it.
+4. Save each file. Click index.html and then the green Run button. Press Hello World
+   once. Refresh to reset the page.
+
+If something fails
+------------------
+
+Symptom    /    Check
+Blank page    /    Compare the script src to the generated frame and match uiArea to
+    placeAt.
+View fails to load    /    Use content.Main, the lowercase content package and exact
+    Main filenames.
+Button does nothing    /    Match the XML press value to changeText in the controller.
+Dashboard opens    /    Run the index in your MVCHelloWorld app.
+
+Check your result
+-----------------
+
+Show the examiner
+
+Show the button before and after the click. Point out the view, its controllerName and
+the matching JavaScript method.
+
+If it goes wrong
+
+Run the application from SAP. Opening the HTML file directly from a laptop cannot
+resolve the lab’s SAPUI5 library path.
+
+How to explain it
+
+The view presents controls and the controller handles events. A model supplies data
+when needed. This button example needs no separate model.
+
+FILES BESIDE THIS GUIDE
+code/01-index.html.txt
+    Editor → index.html
+code/02-Main.view.xml.txt
+    Editor → content/Main.view.xml
+code/03-Main.controller.js.txt
+    Editor → content/Main.controller.js
+
+Open REFER_PDF.txt in this folder for source filenames and page numbers.

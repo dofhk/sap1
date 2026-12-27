@@ -1,0 +1,298 @@
+M4   SEGMENTATION AND FORECASTING
+
+Tasks 1 and 2 form one practice example. Task 3 is independent. If you already have 60
+monthly inputs and seven PAL settings, check 01, 06 and 15 before using 16.
+
+Paths to code are relative to the task folders shown below.
+
+FOLDER    M4/T1-table-function
+M4 T1 · Create a customer segmentation table function
+-----------------------------------------------------
+
+Curriculum 3 · Data Mining
+
+Turn sales rows into a table of customer groups. This example is for practice.
+
+> Practice example. The college lists this task under M4. The assigned forecasting
+material does not specify a segmentation rule or a function signature. The worked
+example below counts distinct orders. Replace it with the rule and fields in your
+question. It has not been tested on the lab server.
+
+How the question may be asked
+-----------------------------
+
+- Create a table function that assigns customers to segments.
+- Return one row per customer per year using the segmentation rule supplied.
+
+Understand the example
+----------------------
+
+A customer with order A on three rows placed one order. A customer with orders A and B
+placed two. Count distinct order numbers within each year and customer. The example
+labels one order Single and two or more Repeat. It excludes customers with no sales.
+
+Create and test
+---------------
+
+1. Open Curriculum 1 → Catalog → SQL Console. The curriculum number for the topic is
+   3. SQL Console is the tool used for this practice version.
+2. Run 01. Confirm your assigned schema. Replace XXX everywhere and check the exact
+   sales table in Catalog → your schema → Tables. Use a populated physical table from
+   M1 T4.
+3. Run 02 to see which years exist. Choose one with data. If your account has a
+   differently named table, update the quoted source in both 02 and 03.
+4. Inspect Functions in your schema for TF_SEG_PRACTICE_XXX. If absent, paste the
+   complete file 03 and execute from CREATE through the final END; as a single block.
+   For an existing function, inspect it or use a new practice name in every reference.
+5. Refresh Functions. Run 04 separately. Change 2011 to the chosen year. You should
+   see SALES_YEAR, CUSTOMER_NUMBER, ORDERS and SEGMENT.
+6. Compare one customer with their source orders. Count unique order numbers in that
+   year. Check the segment, then use the function in M4 T2.
+
+Adapting to a different question
+--------------------------------
+
+If the examiner supplies thresholds, use the specified comparison, including equality
+at each boundary. For revenue bands, aggregate the required revenue measure in
+comparable currency first. Do not reuse an order-count rule for a revenue question. If
+given a repository template, keep its declared inputs and return types.
+
+Check your result
+-----------------
+
+Show the examiner
+
+A query against the function and one customer whose segment you can verify by hand.
+
+If it goes wrong
+
+Table functions need parentheses in SELECT. Check quoted names and declared result
+types. If CREATE is restricted, use the instructor’s designated template or request
+the missing grant.
+
+How to explain it
+
+A table function returns rows that another query or a graphical view can use.
+
+Related walkthroughs
+
+- M1 T4 · Create and populate customer, product and sales tables
+
+FILES BESIDE THIS GUIDE
+code/01-check-schema.txt
+    SQL Console
+code/02-available-years.txt
+    SQL Console
+code/03-example-create-function.txt
+    SQL Console
+code/04-example-test-year.txt
+    SQL Console
+
+Open REFER_PDF.txt in this folder for source filenames and page numbers.
+
+
+==============================================================================
+
+FOLDER    M4/T2-year-view
+M4 T2 · Display customer segments for a chosen year
+---------------------------------------------------
+
+Curriculum 3 · Data Mining
+
+Pass a table function’s results to a graphical calculation view and verify one year.
+
+> Practice example. The college lists this task under M4. The assigned forecasting
+material does not specify a segmentation rule or a function signature. The worked
+example below counts distinct orders. Replace it with the rule and fields in your
+question. It has not been tested on the lab server.
+
+How the question may be asked
+-----------------------------
+
+- Build a calculation view using a table function for customer segmentation.
+- Display the annual segments for a given year or prompt the user for a year.
+
+Steps
+-----
+
+1. Complete M4 T1 or locate the assigned function. Run file 01 for the practice
+   function. Choose a year that returned rows. Keep this result open for comparison.
+2. In Editor → Content → gbi-student-XXX choose New → Calculation View. For the
+   practice example use CV_SEG_PRACTICE_XXX and data category Dimension.
+3. Select the existing Projection → +. Find TF_SEG_PRACTICE_XXX under GBI_XXX. Select
+   the table function as source if supported by the installed editor.
+4. Open Mapping. Move SALES_YEAR, CUSTOMER_NUMBER, ORDERS and SEGMENT to the output.
+   The sample function returns all years.
+5. For a fixed year, paste file 02 into Projection → Filter Expression. Use the same
+   year as in step 1.
+6. For a year prompt, use an input parameter instead of the fixed expression. In
+   Semantics → Parameters/Variables create an integer input IP_YEAR. In the projection
+   expression editor insert SALES_YEAR, an equals sign and the parameter from its
+   list. If the supplied function itself takes a year argument, use the editor’s input
+   mapping to bind the parameter to that argument.
+7. Open Semantics → Columns. Keep the four example fields as attributes, identifying
+   the row by year and customer. Save, activate and run. Supply the year if prompted.
+8. Compare the returned customers and segments with step 1. Every visible year should
+   match the request. Try a second year with data if the prompt is enabled.
+
+Check your result
+-----------------
+
+Show the examiner
+
+The function in the source panel, the year restriction and the resulting customer
+list.
+
+If it goes wrong
+
+If no function appears, check the schema, activation, grants and whether this
+Workbench supports table-function sources. A successful SQL test verifies the function
+only. If the list is empty, check that the selected year exists.
+
+How to explain it
+
+The function calculates a segment per customer-year. The example view chooses which
+year to show.
+
+Related walkthroughs
+
+- M4 T1 · Create a customer segmentation table function
+
+FILES BESIDE THIS GUIDE
+code/01-compare-year.txt
+    SQL Console
+code/02-fixed-year.txt
+    Projection → Filter Expression
+
+Open REFER_PDF.txt in this folder for source filenames and page numbers.
+
+
+==============================================================================
+
+FOLDER    M4/T3-forecast
+M4 T3 · Forecast sales revenue for the next 12 months
+-----------------------------------------------------
+
+Curriculum 3 · Data Mining
+
+Supply monthly revenue and seven settings to PAL. Look for the final 12 periods in the
+result.
+
+How the question may be asked
+-----------------------------
+
+- Forecast next year’s sales using triple exponential smoothing.
+- Inspect the PAL procedure, prepare the input and parameter tables and display the
+   forecast.
+
+First choose the correct run
+----------------------------
+
+Go to Fiori → Curriculum 1 → SAP HANA Catalog → blue SQL icon. Open one text file at a
+time, paste its statement into the console, select it through the semicolon and press
+the green Run triangle. Check the result grid and the newest log line after each
+statement.
+
+- First run with no input tables. Follow files 01–16 in order.
+- Already populated. Run 01, 06, 15. If the inputs are correct, run 16. Repeating the
+   INSERT files can duplicate data.
+- Partially created. Skip CREATE for existing tables. Fill only verified empty inputs
+   or missing settings. Inspect unexpected rows before doing anything else.
+
+Step 1. Inspect the procedure
+-----------------------------
+
+Run 01 and check your own schema. Run 02 and 03 for the signature and field types. In
+_SYS_AFL, GBI_211_PAS3_1_TRIPLESMOOTH receives two input tables and returns a result
+table. PAL means Predictive Analysis Library.
+
+Step 2. Build P1
+----------------
+
+Use 04 to create SALES_REVENUE_TS_PAL. File 05 takes the demo revenue forecast view,
+groups revenue by year and month, and numbers the monthly totals in chronological
+order. Use two underscores on each side of ID. Run 06 and verify one row per period.
+The course sample has IDs 1–60.
+
+Step 3. Build P2
+----------------
+
+Use 07 to create TS_PARAM. Insert each row once with 08–14. Run 15 and verify exactly
+one row per setting.
+
+Files    /    Name    /    Value    /    Column
+08–10    /    ALPHA, BETA, GAMMA    /    0.1 each    /    doubleArgs
+11–12    /    CYCLE, FORECAST_NUM    /    12 each    /    intArgs
+13–14    /    SEASONAL, INITIAL_METHOD    /    1 each    /    intArgs
+
+ALPHA, BETA and GAMMA tune the level, trend and seasonal component. CYCLE sets a
+yearly season in monthly data. FORECAST_NUM requests twelve new months. Remember 3
+decimals, 2 twelves, 2 ones.
+
+Step 4. Return P3
+-----------------
+
+Run 16. Keep the ? as the output placeholder. In the tested sample the result had 72
+rows with TIME and Forecasted_Revenue. Periods 61–72 are the forecasts following the
+60 input months. Do not call all 72 rows future predictions.
+
+Two handout corrections
+-----------------------
+
+The example insert targets a faculty schema. These files use the current schema
+checked in 01. The final handout CALL switches parameter-table names. Here the table
+created in 07 and passed in 16 is TS_PARAM throughout.
+
+Check your result
+-----------------
+
+Show the examiner
+
+Show the 60 monthly inputs, seven settings and the last twelve forecast values for the
+reference sample.
+
+If it goes wrong
+
+If a table exists, inspect rather than recreate it. For a parameter mismatch compare
+column order and SQL types against 03. A missing procedure or missing EXECUTE
+permission needs lab support.
+
+How to explain it
+
+Triple exponential smoothing accounts for level, trend and seasonality.
+
+FILES BESIDE THIS GUIDE
+code/01-schema.txt
+    SQL Console
+code/02-inspect-signature.txt
+    SQL Console
+code/03-inspect-columns.txt
+    SQL Console
+code/04-create-history.txt
+    SQL Console
+code/05-insert-months.txt
+    SQL Console
+code/06-check-months.txt
+    SQL Console
+code/07-create-settings.txt
+    SQL Console
+code/08-alpha.txt
+    SQL Console
+code/09-beta.txt
+    SQL Console
+code/10-gamma.txt
+    SQL Console
+code/11-cycle.txt
+    SQL Console
+code/12-forecast-num.txt
+    SQL Console
+code/13-seasonal.txt
+    SQL Console
+code/14-initial-method.txt
+    SQL Console
+code/15-check-settings.txt
+    SQL Console
+code/16-run-forecast.txt
+    SQL Console
+
+Open REFER_PDF.txt in this folder for source filenames and page numbers.

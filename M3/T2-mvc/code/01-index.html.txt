@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>MVC Hello World</title>
+  <script id="sap-ui-bootstrap"
+    src="/sap/ui5/1/resources/sap-ui-core.js"
+    data-sap-ui-theme="sap_bluecrystal"
+    data-sap-ui-libs="sap.m"></script>
+  <script>
+    sap.ui.localResources("content");
+    sap.ui.view({
+      id: "idmain1",
+      viewName: "content.Main",
+      type: sap.ui.core.mvc.ViewType.XML
+    }).placeAt("uiArea");
+  </script>
+</head>
+<body class="sapUiBody">
+  <div id="uiArea"></div>
+</body>
+</html>

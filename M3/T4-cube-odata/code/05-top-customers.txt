@@ -1,0 +1,1 @@
+/Sales?$select=CUSTOMER_NAME,REVENUE&$orderby=REVENUE%20desc&$top=5

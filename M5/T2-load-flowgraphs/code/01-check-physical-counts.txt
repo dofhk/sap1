@@ -1,0 +1,8 @@
+SELECT 'Customer' AS "Table", COUNT(*) AS "Records"
+FROM "GBI_XXX"."gbi-student-XXX::CUSTOMER_ATTR_XXX"
+UNION ALL
+SELECT 'Product' AS "Table", COUNT(*) AS "Records"
+FROM "GBI_XXX"."gbi-student-XXX::PRODUCT_ATTR_XXX"
+UNION ALL
+SELECT 'Sales' AS "Table", COUNT(*) AS "Records"
+FROM "GBI_XXX"."gbi-student-XXX::SALES_XXX";

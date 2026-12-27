@@ -1,0 +1,10 @@
+M2 TASK 4    Identify supplies affected by a disruption in China
+Curriculum 6 — Graph Processing
+
+Curriculum 6 — Graph Processing
+File    03_Introduction_to_Graph_Processing_Chapter_02_Graph_Processing_on_SAP_HANA_Exercise_en.pdf
+Pages   7–9
+Focus   Exercise 5. V1 and V2 on p. 8, operations and results on p. 9.
+Open    References/C6/03_Introduction_to_Graph_Processing_Chapter_02_Graph_Processing_on_SAP_HANA_Exercise_en.pdf
+
+Page numbers count the first PDF page as 1. Open paths beginning References/ from the repository root. For a URL, open it in a browser. In GitHub use Download raw file if the PDF preview does not load.

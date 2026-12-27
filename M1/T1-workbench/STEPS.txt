@@ -1,0 +1,52 @@
+M1 T1 · Explore the Web-based Development Workbench
+---------------------------------------------------
+
+Curriculum 2 · Native Development
+
+Run a demo dashboard and return to the source files without editing them.
+
+How the question may be asked
+-----------------------------
+
+- Open the sample UI5 application and demonstrate the Editor.
+- How do you switch files, inspect a package and restore the navigation pane?
+
+Open the right app
+------------------
+
+1. Sign in at the lab’s Fiori Launchpad. In Curriculum 2 → Native Development, select
+   SAP HANA Editor. If the Workbench welcome screen opens, choose Editor.
+2. Expand Content in the left tree using the small arrow. Right-click gbi-demo to see
+   the package menu. Dismiss it without changing anything.
+3. Expand gbi-demo → UI5App. Open index.html. Look at the path above the editor,
+   especially if several tabs have the same name.
+4. With the HTML tab active, press the green Run triangle. Allow the new tab for the
+   assigned server. Look for the GBI dashboard and profit and revenue by city.
+
+Demonstrate the Editor
+----------------------
+
+1. Return to Editor. Open .xsaccess alongside index.html. Switch between the two tabs.
+   HTML defines the page and .xsaccess controls application access.
+2. Double-click a tab to hide the tree. Double-click again to restore it.
+3. Save any personal edits first. Right-click index.html → Close Others if asked to
+   leave only the HTML file open.
+
+Check your result
+-----------------
+
+Show the examiner
+
+The demo dashboard in one tab and gbi-demo → UI5App → index.html in the Editor.
+
+If it goes wrong
+
+If the screen shows a Hello World button, you ran the M3 app. Check the package. If
+Run is disabled, select index.html instead of .xsaccess.
+
+How to explain it
+
+Editor works with design files. Catalog lets you inspect the database objects those
+files create.
+
+Open REFER_PDF.txt in this folder for source filenames and page numbers.

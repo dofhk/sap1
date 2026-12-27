@@ -1,0 +1,5 @@
+service {
+  "gbi-student-XXX::SALES_CUBE_CV_XXX" as "Sales"
+    keys generate local "ID"
+    aggregates always;
+}

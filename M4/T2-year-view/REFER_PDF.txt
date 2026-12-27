@@ -1,0 +1,18 @@
+M4 TASK 2    Display customer segments for a chosen year
+Curriculum 3 — Data Mining
+
+College handout
+File    MODULE CURRICULUM MAPPING.pdf
+Pages   1
+Focus   Module 4 Task 2 lists the objective only.
+Open    References/College/MODULE CURRICULUM MAPPING.pdf
+
+Unofficial practice supplement
+File    SAP_M4_Segmentation_Practice.pdf
+Pages   2
+Focus   Practice graphical view and single-year check.
+Open    References/College/SAP_M4_Segmentation_Practice.pdf
+
+The course mapping lists Curriculum 3, 06_Data_Mining_Chapter_01_Forecasting_Case_Study_en.pdf. Its pages could not be verified. The included three-page forecasting PDF is a rendering of 25NHOP715-SAP-forecasting.docx. The two-page segmentation PDF is a practice example, with no official thresholds supplied.
+
+Page numbers count the first PDF page as 1. Open paths beginning References/ from the repository root. For a URL, open it in a browser. In GitHub use Download raw file if the PDF preview does not load.

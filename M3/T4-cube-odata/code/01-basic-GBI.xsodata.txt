@@ -1,0 +1,7 @@
+service {
+  "GBI_DEMO"."GBI_DEMO_PRODUCT" as "Products";
+  "GBI_DEMO"."GBI_DEMO_CUSTOMER" as "Customers";
+  "gbi-demo.WebIDE::GBI_DEMO_SALES_CUBE_CV" as "Sales"
+    keys generate local "ID"
+    aggregates always;
+}

@@ -1,0 +1,16 @@
+M1 TASK 4    Create and populate customer, product and sales tables
+Curriculum 1 — Introduction to SAP HANA
+
+Curriculum 1 — Introduction to SAP HANA
+File    06_Introduction_to_SAP_HANA_Chapter_5_Case_Study_en.pdf
+Pages   2–8
+Focus   Step 1 pp. 2–4, Step 2 pp. 5–8.
+Open    References/C1/06_Introduction_to_SAP_HANA_Chapter_5_Case_Study_en.pdf
+
+Curriculum 1 — Introduction to SAP HANA
+File    07_Introduction_to_SAP_HANA_Chapter_5_Case_Study_Solution_en.pdf
+Pages   1–13
+Focus   Customer pp. 1–2, product pp. 3–4, sales pp. 5–6, remote source pp. 7–8 and graph loads pp. 9–13.
+Open    References/C1/07_Introduction_to_SAP_HANA_Chapter_5_Case_Study_Solution_en.pdf
+
+Page numbers count the first PDF page as 1. Open paths beginning References/ from the repository root. For a URL, open it in a browser. In GitHub use Download raw file if the PDF preview does not load.

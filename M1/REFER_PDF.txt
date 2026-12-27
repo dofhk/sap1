@@ -1,0 +1,51 @@
+Page numbers count the first PDF page as 1. Open paths beginning References/ from the
+repository root. For a URL, open it in a browser. In GitHub use Download raw file if
+the PDF preview does not load.
+
+M1 TASK 1    Explore the Web-based Development Workbench
+Curriculum 2 — Native Development
+
+Curriculum 2 — Native Development
+File    03_Native_Development_Chapter_01_Web-based_Develeopment_Workbench_Exercise_en.pdf
+Pages   1–5
+Focus   p. 1 opens Editor, p. 2 covers the package menu, p. 3 runs the app and pp. 4–5 cover tabs.
+Open    References/C2/03_Native_Development_Chapter_01_Web-based_Develeopment_Workbench_Exercise_en.pdf
+
+==============================================================================
+
+M1 TASK 2    Inspect a table and display its rows
+Curriculum 1 — Introduction to SAP HANA
+
+Curriculum 1 — Introduction to SAP HANA
+File    03_Introduction_to_SAP_HANA_Chapter_3_Data_Modeling_Exercise_en.pdf
+Pages   1–2
+Focus   p. 1 login, p. 2 Task 2, Open Definition and Open Content.
+Open    References/C1/03_Introduction_to_SAP_HANA_Chapter_3_Data_Modeling_Exercise_en.pdf
+
+==============================================================================
+
+M1 TASK 3    Trace the product view to its source
+Curriculum 1 — Introduction to SAP HANA
+
+Curriculum 1 — Introduction to SAP HANA
+File    03_Introduction_to_SAP_HANA_Chapter_3_Data_Modeling_Exercise_en.pdf
+Pages   3
+Focus   Task 3 opens the product view and asks for its source.
+Open    References/C1/03_Introduction_to_SAP_HANA_Chapter_3_Data_Modeling_Exercise_en.pdf
+
+==============================================================================
+
+M1 TASK 4    Create and populate customer, product and sales tables
+Curriculum 1 — Introduction to SAP HANA
+
+Curriculum 1 — Introduction to SAP HANA
+File    06_Introduction_to_SAP_HANA_Chapter_5_Case_Study_en.pdf
+Pages   2–8
+Focus   Step 1 pp. 2–4, Step 2 pp. 5–8.
+Open    References/C1/06_Introduction_to_SAP_HANA_Chapter_5_Case_Study_en.pdf
+
+Curriculum 1 — Introduction to SAP HANA
+File    07_Introduction_to_SAP_HANA_Chapter_5_Case_Study_Solution_en.pdf
+Pages   1–13
+Focus   Customer pp. 1–2, product pp. 3–4, sales pp. 5–6, remote source pp. 7–8 and graph loads pp. 9–13.
+Open    References/C1/07_Introduction_to_SAP_HANA_Chapter_5_Case_Study_Solution_en.pdf

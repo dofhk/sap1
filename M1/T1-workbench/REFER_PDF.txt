@@ -1,0 +1,10 @@
+M1 TASK 1    Explore the Web-based Development Workbench
+Curriculum 2 — Native Development
+
+Curriculum 2 — Native Development
+File    03_Native_Development_Chapter_01_Web-based_Develeopment_Workbench_Exercise_en.pdf
+Pages   1–5
+Focus   p. 1 opens Editor, p. 2 covers the package menu, p. 3 runs the app and pp. 4–5 cover tabs.
+Open    References/C2/03_Native_Development_Chapter_01_Web-based_Develeopment_Workbench_Exercise_en.pdf
+
+Page numbers count the first PDF page as 1. Open paths beginning References/ from the repository root. For a URL, open it in a browser. In GitHub use Download raw file if the PDF preview does not load.

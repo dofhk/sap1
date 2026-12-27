@@ -1,0 +1,4 @@
+CREATE COLUMN TABLE TS_PARAM (
+    "Name" VARCHAR(50), "intArgs" INTEGER,
+    "doubleArgs" DOUBLE, "strArgs" VARCHAR(100)
+);

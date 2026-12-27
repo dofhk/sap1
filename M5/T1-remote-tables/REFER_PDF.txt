@@ -1,0 +1,16 @@
+M5 TASK 1    Connect a remote source and three virtual tables
+Curriculum 1 — Introduction to SAP HANA
+
+Curriculum 1 — Introduction to SAP HANA
+File    06_Introduction_to_SAP_HANA_Chapter_5_Case_Study_en.pdf
+Pages   5–6
+Focus   Step 2, source settings and virtual tables. Adapted p. 6 omits the lab credential.
+Open    References/C1/06_Introduction_to_SAP_HANA_Chapter_5_Case_Study_en.pdf
+
+Curriculum 1 — Introduction to SAP HANA
+File    07_Introduction_to_SAP_HANA_Chapter_5_Case_Study_Solution_en.pdf
+Pages   7–8
+Focus   FileAdapter setup and virtual table creation. Adapted p. 7 omits the lab credential.
+Open    References/C1/07_Introduction_to_SAP_HANA_Chapter_5_Case_Study_Solution_en.pdf
+
+Page numbers count the first PDF page as 1. Open paths beginning References/ from the repository root. For a URL, open it in a browser. In GitHub use Download raw file if the PDF preview does not load.

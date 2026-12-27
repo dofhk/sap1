@@ -1,0 +1,62 @@
+COURSE FILE CHECKLIST
+
+The references below are already included. Keep the original names including the
+spelling of Develeopment and the # in the MVC filename. Curriculum 1 files 06 and 07
+have adapted credential pages. For exact task page ranges open REFER_PDF.txt.
+
+Curriculum 2 — Native Development
+References/C2/03_Native_Development_Chapter_01_Web-based_Develeopment_Workbench_Exercise_en.pdf
+M1 T1
+
+Curriculum 1 — Introduction to SAP HANA
+References/C1/03_Introduction_to_SAP_HANA_Chapter_3_Data_Modeling_Exercise_en.pdf
+M1 T2, M1 T3
+
+Curriculum 1 — Introduction to SAP HANA
+References/C1/06_Introduction_to_SAP_HANA_Chapter_5_Case_Study_en.pdf
+M1 T4, M3 T3, M5 T1, M5 T2
+
+Curriculum 1 — Introduction to SAP HANA
+References/C1/07_Introduction_to_SAP_HANA_Chapter_5_Case_Study_Solution_en.pdf
+M1 T4, M3 T3, M5 T1, M5 T2
+
+Curriculum 6 — Graph Processing
+References/C6/01_Introduction_to_Graph_Processing_Chapter_01_Introduction_to_Graphs_Exercise_en.pdf
+M2 T1
+
+Curriculum 6 — Graph Processing
+References/C6/03_Introduction_to_Graph_Processing_Chapter_02_Graph_Processing_on_SAP_HANA_Exercise_en.pdf
+M2 T2, M2 T3, M2 T4
+
+Curriculum 2 — Native Development
+References/C2/06_Native_Development_Chapter_02_OData_in_SAP_HANA_Case_Study_en.pdf
+M3 T1, M3 T4
+
+Curriculum 2 — Native Development
+References/C2/10_Native_Development_Chapter_03_SAPUI5_Exercise_#2_en.pdf
+M3 T2
+
+Curriculum 1 — Introduction to SAP HANA
+References/C1/08_Introduction_to_SAP_HANA_Chapter_5_Geocoding_Exercise_(optional)_en.pdf
+M5 T2, M5 T3
+
+College handout
+References/College/25NHOP715-SAP-forecasting.pdf
+M4 T3
+
+College handout
+References/College/MODULE CURRICULUM MAPPING.pdf
+All modules
+
+Unofficial practice supplement
+References/College/SAP_M4_Segmentation_Practice.pdf
+M4 T1, M4 T2
+
+OPTIONAL MATERIAL STILL TO LOCATE
+The course mapping lists Curriculum 3,
+06_Data_Mining_Chapter_01_Forecasting_Case_Study_en.pdf. Its pages could not be
+verified. The included three-page forecasting PDF is a rendering of
+25NHOP715-SAP-forecasting.docx. The two-page segmentation PDF is a practice example,
+with no official thresholds supplied.
+
+If a dedicated customer segmentation lab sheet is supplied, use it to replace the example rules in M4 T1 and T2. Verify the page numbers in that edition before updating the indexes.

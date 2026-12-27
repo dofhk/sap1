@@ -1,0 +1,10 @@
+M1 TASK 3    Trace the product view to its source
+Curriculum 1 — Introduction to SAP HANA
+
+Curriculum 1 — Introduction to SAP HANA
+File    03_Introduction_to_SAP_HANA_Chapter_3_Data_Modeling_Exercise_en.pdf
+Pages   3
+Focus   Task 3 opens the product view and asks for its source.
+Open    References/C1/03_Introduction_to_SAP_HANA_Chapter_3_Data_Modeling_Exercise_en.pdf
+
+Page numbers count the first PDF page as 1. Open paths beginning References/ from the repository root. For a URL, open it in a browser. In GitHub use Download raw file if the PDF preview does not load.

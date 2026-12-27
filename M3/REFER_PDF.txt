@@ -1,0 +1,51 @@
+Page numbers count the first PDF page as 1. Open paths beginning References/ from the
+repository root. For a URL, open it in a browser. In GitHub use Download raw file if
+the PDF preview does not load.
+
+M3 TASK 1    Publish the product table as an OData service
+Curriculum 2 — Native Development
+
+Curriculum 2 — Native Development
+File    06_Native_Development_Chapter_02_OData_in_SAP_HANA_Case_Study_en.pdf
+Pages   2–8
+Focus   App and models pp. 2–3, service pp. 4–6, Explorer and metadata pp. 6–7, queries p. 8.
+Open    References/C2/06_Native_Development_Chapter_02_OData_in_SAP_HANA_Case_Study_en.pdf
+
+==============================================================================
+
+M3 TASK 2    Build an MVC Hello World app
+Curriculum 2 — Native Development
+
+Curriculum 2 — Native Development
+File    10_Native_Development_Chapter_03_SAPUI5_Exercise_#2_en.pdf
+Pages   1–9
+Focus   Create scaffold pp. 1–3, XML pp. 3–4, controller pp. 5–6, index p. 7, run pp. 8–9.
+Open    References/C2/10_Native_Development_Chapter_03_SAPUI5_Exercise_#2_en.pdf
+
+==============================================================================
+
+M3 TASK 3    Build customer and product dimensions and a sales cube
+Curriculum 1 — Introduction to SAP HANA
+
+Curriculum 1 — Introduction to SAP HANA
+File    06_Introduction_to_SAP_HANA_Chapter_5_Case_Study_en.pdf
+Pages   9–16
+Focus   Customer pp. 9–11, product pp. 12–13, sales pp. 14–16.
+Open    References/C1/06_Introduction_to_SAP_HANA_Chapter_5_Case_Study_en.pdf
+
+Curriculum 1 — Introduction to SAP HANA
+File    07_Introduction_to_SAP_HANA_Chapter_5_Case_Study_Solution_en.pdf
+Pages   14–29
+Focus   Customer pp. 14–22, product pp. 23–25, cube pp. 26–29. Optional legacy Lumira workaround pp. 29–30.
+Open    References/C1/07_Introduction_to_SAP_HANA_Chapter_5_Case_Study_Solution_en.pdf
+
+==============================================================================
+
+M3 TASK 4    Expose a calculation view through OData
+Curriculum 2 — Native Development
+
+Curriculum 2 — Native Development
+File    06_Native_Development_Chapter_02_OData_in_SAP_HANA_Case_Study_en.pdf
+Pages   9–12
+Focus   Multiple endpoints p. 9, Sales and generated key p. 10, SalesOrders p. 11 and year filter p. 12.
+Open    References/C2/06_Native_Development_Chapter_02_OData_in_SAP_HANA_Case_Study_en.pdf

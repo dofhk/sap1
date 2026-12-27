@@ -1,0 +1,206 @@
+M2   GRAPH PROCESSING
+
+Start each question with a clean workspace. Use a filter for one property, shortest
+path for two endpoints, an incoming neighborhood for a kit and Pattern Editor for two
+linked conditions.
+
+Paths to code are relative to the task folders shown below.
+
+FOLDER    M2/T1-filter
+M2 T1 · Explore a graph and filter suppliers
+--------------------------------------------
+
+Curriculum 6 · Graph Processing
+
+Show the objects and their relationships, then display only supplier vertices.
+
+How the question may be asked
+-----------------------------
+
+- Visualize the demo graph and show all suppliers.
+- Inspect a vertex, an edge and the country distribution. Then filter by TYPE.
+
+Steps
+-----
+
+1. Open Fiori → Curriculum 6 → Graph Viewer. Choose GBI_GRAPH.GBI_GRAPH_DEMO. The demo
+   traces parts and materials of a bicycle.
+2. In Graph Taxonomy, click COUNTRY. Hover over a pie slice and read its value. Close
+   it with ×. This is the statistics warm-up.
+3. Click Visualize Graph. Choose Toggle Vertices Key to show each identifier. A circle
+   is a vertex. A connecting line is an edge.
+4. Click a vertex to inspect its attributes. Click a line to inspect the relationship.
+   Drag the canvas, zoom and click Center Graph to restore the view.
+5. On the right, open Filter → Add Filter Condition. Choose TYPE, operator =, value
+   Supplier. Click OK, then Apply Filter.
+6. Select a remaining vertex. Show TYPE = Supplier. Remove the condition and apply
+   again before starting another question.
+
+Check your result
+-----------------
+
+Show the examiner
+
+One supplier vertex with the TYPE property visible and the filtered graph behind it.
+
+If it goes wrong
+
+OK saves the condition. Apply Filter changes the graph. Clear an old COUNTRY
+restriction if you see only a subset. Reopen the workspace if necessary.
+
+How to explain it
+
+Filtering selects vertices by a property. It does not find a route.
+
+Open REFER_PDF.txt in this folder for source filenames and page numbers.
+
+
+==============================================================================
+
+FOLDER    M2/T2-shortest-path
+M2 T2 · Trace rubber to a finished tyre
+---------------------------------------
+
+Curriculum 6 · Graph Processing
+
+Find a route between two specified vertices.
+
+How the question may be asked
+-----------------------------
+
+- Find the shortest production path from rubber to tyre.
+- Use Single Source Shortest Path with RBR00 and TYRE1000.
+
+Steps
+-----
+
+1. Open Fiori → Curriculum 6 → Graph Viewer. Choose GBI_GRAPH.GBI_GRAPH_DEMO. Clear
+   supplier and country filters, then choose Visualize Graph.
+2. Expand Graph Interaction on the right. Select Single Source Shortest Path.
+3. Set Start Vertex to RBR00 (two zeros). Set Target Vertex to TYRE1000 (TYRE with a
+   Y). To select on the graph, use the target icon next to the field and click the
+   vertex.
+4. Leave Weight Column unchanged for this exercise. Click Execute.
+5. Open Result. Read the ordered keys from start to finish. Select a row to highlight
+   the corresponding vertex. Count the edges if asked for an unweighted distance.
+6. After showing the path, click Clear Color.
+
+Check your result
+-----------------
+
+Show the examiner
+
+Point to the rubber start, the highlighted edges, the finished tyre and the ordered
+Result list.
+
+If it goes wrong
+
+If the route is missing, reset filters, check direction and type the IDs again. Use
+the main instruction RBR00, even if a margin note looks shorter.
+
+How to explain it
+
+Without a weight column, the shortest path minimizes the number of edges.
+
+Open REFER_PDF.txt in this folder for source filenames and page numbers.
+
+
+==============================================================================
+
+FOLDER    M2/T3-neighborhood
+M2 T3 · Find the components of a Touring Seat Kit
+-------------------------------------------------
+
+Curriculum 6 · Graph Processing
+
+Start from one finished product and follow the links back to all inputs.
+
+How the question may be asked
+-----------------------------
+
+- Find every component used to build a Touring Seat Kit.
+- Run an incoming neighborhood search on TRSK1000 and explain distance.
+
+Steps
+-----
+
+1. Open Fiori → Curriculum 6 → Graph Viewer. Choose GBI_GRAPH.GBI_GRAPH_DEMO. Click
+   Visualize Graph with no active filter.
+2. Open Graph Interaction → Neighborhood Search. Enter TRSK1000 as Start Vertex.
+3. Select Incoming because components feed into the kit. Keep the default depth, 1000
+   in the exercise. A depth of one would restrict the search to direct inputs.
+4. Click Execute → Result. Inspect the colored vertices and their distances. Select a
+   component in the list to find it on the canvas.
+5. Explain one result. An input one edge away has distance 1. A part feeding an
+   intermediate component can be farther away.
+
+Check your result
+-----------------
+
+Show the examiner
+
+Show the kit ID, Incoming direction and a component with its distance in Result.
+
+If it goes wrong
+
+If only downstream products appear, change Outgoing to Incoming. If you see old
+highlights, Clear Color and run again.
+
+How to explain it
+
+The question gives one starting point and asks what feeds it, so no target vertex is
+needed.
+
+Open REFER_PDF.txt in this folder for source filenames and page numbers.
+
+
+==============================================================================
+
+FOLDER    M2/T4-pattern
+M2 T4 · Identify supplies affected by a disruption in China
+-----------------------------------------------------------
+
+Curriculum 6 · Graph Processing
+
+Return connected pairs satisfying two conditions.
+
+How the question may be asked
+-----------------------------
+
+- A volcano in China disrupts supplies. Find affected components using pattern
+   matching.
+- Match a supplier and a connected vertex whose country is China.
+
+Steps
+-----
+
+1. Open Fiori → Curriculum 6 → Graph Viewer. Choose GBI_GRAPH.GBI_GRAPH_DEMO. Clear
+   old filters. Click Pattern Editor in the upper right. Keep the default connected
+   pair V1 and V2.
+2. Select the first circle V1. In the right panel choose TYPE (VARCHAR), =, Supplier.
+   Click Add (+).
+3. Now click V2. Select COUNTRY (VARCHAR), =, China. Click Add (+) again. Use China
+   exactly as the graph exercise specifies.
+4. Check Operations for two rows assigned to different vertices. Click Execute.
+5. Open Result. Select a match to inspect the pair and its edge. Report the displayed
+   component identifiers. In one reference run the pairs were IRON1000 → SS1000,
+   BX2000 → RF1000 and VULK1000 → BTW1000.
+
+Check your result
+-----------------
+
+Show the examiner
+
+Show both Operations rows and one highlighted result pair. Use the live results if the
+dataset differs.
+
+If it goes wrong
+
+If no pairs match, make sure the second condition was saved on V2. A single filter on
+V1 cannot express this two-vertex pattern.
+
+How to explain it
+
+Pattern matching asks for connected objects with specified properties.
+
+Open REFER_PDF.txt in this folder for source filenames and page numbers.

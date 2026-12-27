@@ -1,0 +1,10 @@
+M3 TASK 4    Expose a calculation view through OData
+Curriculum 2 — Native Development
+
+Curriculum 2 — Native Development
+File    06_Native_Development_Chapter_02_OData_in_SAP_HANA_Case_Study_en.pdf
+Pages   9–12
+Focus   Multiple endpoints p. 9, Sales and generated key p. 10, SalesOrders p. 11 and year filter p. 12.
+Open    References/C2/06_Native_Development_Chapter_02_OData_in_SAP_HANA_Case_Study_en.pdf
+
+Page numbers count the first PDF page as 1. Open paths beginning References/ from the repository root. For a URL, open it in a browser. In GitHub use Download raw file if the PDF preview does not load.

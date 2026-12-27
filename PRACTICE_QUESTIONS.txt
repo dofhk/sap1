@@ -1,0 +1,99 @@
+Practice prompts based on the task mapping. These are examples, not exam predictions.
+
+M1 T1
+A. Open the sample UI5 application and demonstrate the Editor.
+B. How do you switch files, inspect a package and restore the navigation pane?
+Check your answer in M1/T1-workbench/STEPS.txt
+
+M1 T2
+A. Display the structure and contents of the demo customer table.
+B. What are the data type and size of COUNTRY? Is the table a row store or column
+store?
+Check your answer in M1/T2-table-inspection/STEPS.txt
+
+M1 T3
+A. Display a calculation view and identify its input table.
+B. Trace the product column mappings. Which price field is left out?
+Check your answer in M1/T3-trace-projection/STEPS.txt
+
+M1 T4
+A. Create column-store tables for customer and product master data and sales
+transactions. Load the sample data.
+B. Define the primary keys, load the three CSV files and verify the physical targets.
+Check your answer in M1/T4-create-and-load/STEPS.txt
+
+M2 T1
+A. Visualize the demo graph and show all suppliers.
+B. Inspect a vertex, an edge and the country distribution. Then filter by TYPE.
+Check your answer in M2/T1-filter/STEPS.txt
+
+M2 T2
+A. Find the shortest production path from rubber to tyre.
+B. Use Single Source Shortest Path with RBR00 and TYRE1000.
+Check your answer in M2/T2-shortest-path/STEPS.txt
+
+M2 T3
+A. Find every component used to build a Touring Seat Kit.
+B. Run an incoming neighborhood search on TRSK1000 and explain distance.
+Check your answer in M2/T3-neighborhood/STEPS.txt
+
+M2 T4
+A. A volcano in China disrupts supplies. Find affected components using pattern
+matching.
+B. Match a supplier and a connected vertex whose country is China.
+Check your answer in M2/T4-pattern/STEPS.txt
+
+M3 T1
+A. Create and consume an OData service for GBI_DEMO_PRODUCT.
+B. Retrieve a particular product, request five records after skipping ten, and show
+JSON.
+Check your answer in M3/T1-products-odata/STEPS.txt
+
+M3 T2
+A. Create an SAPUI5 MVC Hello World application.
+B. Place a button in an XML view and change its text on press using a controller.
+Check your answer in M3/T2-mvc/STEPS.txt
+
+M3 T3
+A. Create calculation views for PRODUCT, CUSTOMER and SALES.
+B. Filter current customers, add text joins and calculate net revenue in a star
+schema.
+Check your answer in M3/T3-calculation-views/STEPS.txt
+
+M3 T4
+A. Create an OData service using a calculation view.
+B. Expose Sales, generate a key and return the top five customers by revenue.
+Check your answer in M3/T4-cube-odata/STEPS.txt
+
+M4 T1
+A. Create a table function that assigns customers to segments.
+B. Return one row per customer per year using the segmentation rule supplied.
+Check your answer in M4/T1-table-function/STEPS.txt
+
+M4 T2
+A. Build a calculation view using a table function for customer segmentation.
+B. Display the annual segments for a given year or prompt the user for a year.
+Check your answer in M4/T2-year-view/STEPS.txt
+
+M4 T3
+A. Forecast next year’s sales using triple exponential smoothing.
+B. Inspect the PAL procedure, prepare the input and parameter tables and display the
+forecast.
+Check your answer in M4/T3-forecast/STEPS.txt
+
+M5 T1
+A. Configure Smart Data Access for customer, product and sales CSVs.
+B. Create a FileAdapter remote source and verify three virtual tables.
+Check your answer in M5/T1-remote-tables/STEPS.txt
+
+M5 T2
+A. Create and execute flowgraphs to populate three local tables.
+B. Map the customer CSV to a physical sink, repeat for product and sales, and prove
+the loads succeeded.
+Check your answer in M5/T2-load-flowgraphs/STEPS.txt
+
+M5 T3
+A. Create and run an ETL replication task for customer latitude and longitude.
+B. Filter expired customers, preserve the customer ID through geocoding and verify the
+GPS table.
+Check your answer in M5/T3-geocode/STEPS.txt

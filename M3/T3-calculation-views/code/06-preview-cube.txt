@@ -1,0 +1,2 @@
+SELECT TOP 10 *
+FROM "_SYS_BIC"."gbi-student-XXX/SALES_CUBE_CV_XXX";

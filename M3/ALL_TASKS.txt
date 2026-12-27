@@ -1,0 +1,427 @@
+M3   ODATA, SAPUI5 AND MODELING
+
+Tasks 1 and 4 share a service shell. Task 2 has its own application. For Task 3, check
+that M1 tables are populated and put both dimensions ahead of the sales cube.
+
+Paths to code are relative to the task folders shown below.
+
+FOLDER    M3/T1-products-odata
+M3 T1 · Publish the product table as an OData service
+-----------------------------------------------------
+
+Curriculum 2 · Native Development
+
+Create a URL that returns product records. An endpoint is a named collection in that
+service.
+
+How the question may be asked
+-----------------------------
+
+- Create and consume an OData service for GBI_DEMO_PRODUCT.
+- Retrieve a particular product, request five records after skipping ten, and show
+   JSON.
+
+Create the service
+------------------
+
+1. Go to Fiori → Curriculum 2 → SAP HANA Editor → Content. Right-click your own
+   gbi-student-XXX → New → Package. Name it UI5App. Use an existing assigned app if
+   one is already present.
+2. Right-click the new app package → Create Application → Empty application (with
+   XSAccess and XSApp) → Create. Keep the generated .xsapp and .xsaccess files. Use
+   the lab’s existing authentication settings.
+3. Right-click UI5App → New → Package. Enter models. Right-click models → New → File
+   and type GBI.xsodata.
+4. Open file 01 below and paste its contents into the new file. Save and wait for
+   successful activation. If the file already exposes other data, preserve its
+   endpoints and include Products only once inside the existing service block.
+
+Consume the service
+-------------------
+
+1. Right-click GBI.xsodata → Open OData Explorer. Select Products and inspect a
+   product ID and name. Explorer is a viewer for services. It lets you read results
+   without building a UI.
+2. Select GBI.xsodata → Run. The URL ending in GBI.xsodata lists collections. To see
+   rows, append the suffix from 03. To inspect names, types and keys use 02 instead.
+3. Return to the service root for each test. Use 04 for BOTL1000, 05 for five entries
+   after the first ten, and 06 for JSON. Use only GET requests on the lab data.
+4. Read the URL from your own server. It should end in
+   /gbi-student-XXX/UI5App/models/GBI.xsodata/Products for the collection. Match
+   capitalization, including MODELS if that is your folder name.
+
+Check your result
+-----------------
+
+Show the examiner
+
+Show the Products endpoint and actual returned records. The collection name alone only
+demonstrates the service root.
+
+If it goes wrong
+
+For a 404, start from Run again and check the full path. For an activation error check
+straight quotes, braces, the semicolon and permissions. Keep .xsaccess intact.
+
+How to explain it
+
+The source is a database table. Products is the name a client uses to request that
+data.
+
+Related walkthroughs
+
+- M3 T4 · Expose a calculation view through OData
+
+FILES BESIDE THIS GUIDE
+code/01-GBI.xsodata.txt
+    Editor → GBI.xsodata
+code/02-metadata.txt
+    Browser → append to the service URL
+code/03-products.txt
+    Browser → append to the service URL
+code/04-one-product.txt
+    Browser → append to the service URL
+code/05-skip-and-top.txt
+    Browser → append to the service URL
+code/06-json.txt
+    Browser → append to the service URL
+
+Open REFER_PDF.txt in this folder for source filenames and page numbers.
+
+
+==============================================================================
+
+FOLDER    M3/T2-mvc
+M3 T2 · Build an MVC Hello World app
+------------------------------------
+
+Curriculum 2 · Native Development
+
+Show a Hello World button. One click should change its text to Clicked!
+
+How the question may be asked
+-----------------------------
+
+- Create an SAPUI5 MVC Hello World application.
+- Place a button in an XML view and change its text on press using a controller.
+
+Build the application shell
+---------------------------
+
+1. In Curriculum 2 → SAP HANA Editor → Content, right-click gbi-student-XXX → New →
+   Package. Use MVCHelloWorld or a fresh assigned practice name.
+2. Right-click MVCHelloWorld → Create Application → Empty application (with XSAccess
+   and XSApp). Keep the generated .xsapp and .xsaccess files.
+3. Keep index.html directly inside MVCHelloWorld. Right-click MVCHelloWorld → New →
+   Package. Name the new package content in lowercase.
+4. Right-click content → New → File twice. Create Main.view.xml and Main.controller.js
+   with a capital M.
+
+Fill three files
+----------------
+
+1. File 01 goes into index.html. It loads SAPUI5, registers content and places the
+   view at uiArea. Use the complete file in a fresh app. If you use Insert Snippet →
+   Empty UI5 frame, keep just one bootstrap, use sap.m and retain your server’s
+   working core script path.
+2. File 02 goes into content/Main.view.xml. The view declares the button. The press
+   property names the event handler.
+3. File 03 goes into content/Main.controller.js. The controller gets the button that
+   fired the event and calls setText on it.
+4. Save each file. Click index.html and then the green Run button. Press Hello World
+   once. Refresh to reset the page.
+
+If something fails
+------------------
+
+Symptom    /    Check
+Blank page    /    Compare the script src to the generated frame and match uiArea to
+    placeAt.
+View fails to load    /    Use content.Main, the lowercase content package and exact
+    Main filenames.
+Button does nothing    /    Match the XML press value to changeText in the controller.
+Dashboard opens    /    Run the index in your MVCHelloWorld app.
+
+Check your result
+-----------------
+
+Show the examiner
+
+Show the button before and after the click. Point out the view, its controllerName and
+the matching JavaScript method.
+
+If it goes wrong
+
+Run the application from SAP. Opening the HTML file directly from a laptop cannot
+resolve the lab’s SAPUI5 library path.
+
+How to explain it
+
+The view presents controls and the controller handles events. A model supplies data
+when needed. This button example needs no separate model.
+
+FILES BESIDE THIS GUIDE
+code/01-index.html.txt
+    Editor → index.html
+code/02-Main.view.xml.txt
+    Editor → content/Main.view.xml
+code/03-Main.controller.js.txt
+    Editor → content/Main.controller.js
+
+Open REFER_PDF.txt in this folder for source filenames and page numbers.
+
+
+==============================================================================
+
+FOLDER    M3/T3-calculation-views
+M3 T3 · Build customer and product dimensions and a sales cube
+--------------------------------------------------------------
+
+Curriculum 1 · Introduction to SAP HANA
+
+Create two descriptive views and join them to sales, then verify that the cube
+preserves the sales totals.
+
+How the question may be asked
+-----------------------------
+
+- Create calculation views for PRODUCT, CUSTOMER and SALES.
+- Filter current customers, add text joins and calculate net revenue in a star schema.
+
+Before you start
+----------------
+
+Open Catalog → SQL Console and run 00. Verify the table names against your own
+Catalog. If your physical tables are empty, follow M1 T4 first. If your old package
+uses sales_attr_XXX or product_attr_XXX, pick the loaded versions. Search for a table
+name in Find Data Sources and check the schema in the results.
+
+Open Curriculum 1 → SAP HANA Editor → Content → gbi-student-XXX. For each model
+right-click the package → New → Calculation View. Choose Graphical where offered. For
+a new node hover over toolbar icons to locate Create Projection or Create Join, then
+place it on the canvas. The green + beside a node adds a data source. To connect
+nodes, drag from the lower node’s top connector to the upper node’s bottom connector.
+
+A. Customer dimension
+---------------------
+
+1. Name it CUSTOMER_DIM_CV_XXX, label Customer XXX, category Dimension. Leave the
+   existing top Projection connected to Semantics.
+2. Place a new Projection_1 below it. Use + to add CUSTOMER_ATTR_XXX from GBI_XXX. In
+   Mapping, expand the left source. Drag fields to the output or use Add to Output.
+3. Map CUSTOMER_NUMBER, CUSTOMER_NAME, CITY, VALID_TO, SALES_ORGANIZATION and COUNTRY.
+   Leave out VALID_FROM. Click Filter Expression and paste 01. Verify the filter is on
+   Projection_1. Omitting a field alone does not filter historical rows.
+4. Add Join_1 above Projection_1. Connect Projection_1 to it. Use + on Join_1 to add
+   GBI_DEMO_COUNTRY from GBI_DEMO. In Join Definition, drag COUNTRY to COUNTRY. Click
+   the line, select Text Join and set the right table’s LANGU as Language Column.
+5. In Join_1 → Mapping, pass all six left fields plus the right SHORT_TEXT. Select
+   that output and edit its Name to SHORT_TEXT_COUNTRY. There are now seven outputs.
+6. Place Join_2 above Join_1. Connect Join_1 to Join_2. Add GBI_DEMO_SALESORG. Link
+   SALES_ORGANIZATION to the matching code on the right. Check the S/Z spelling.
+   Select Text Join and the right LANGU again.
+7. In Join_2 → Mapping, pass the previous seven fields except VALID_TO. Add the right
+   SHORT_TEXT and rename it SHORT_TEXT_SALESORG. Seven outputs remain.
+8. Connect Join_2 to the original Projection and map all seven there. The path is
+   Projection_1 → Join_1 → Join_2 → Projection → Semantics. Bypassing Join_2 loses its
+   text.
+9. In Semantics → Columns tick Key for CUSTOMER_NUMBER. Set the Label Column for
+   COUNTRY to SHORT_TEXT_COUNTRY and for SALES_ORGANIZATION to SHORT_TEXT_SALESORG.
+   Mark the two text fields Hidden. Save and preview.
+10. Run 03 in the SQL Console. No repeated current customer IDs should remain. If a
+   code such as 6000 occurs twice, inspect its validity dates with 04 and verify 01.
+   If texts are missing, check the lookup keys, language field and available
+   translations.
+
+B. Product dimension
+--------------------
+
+1. New Calculation View → PRODUCT_DIM_CV_XXX → label Products XXX → Dimension.
+2. Use + on the existing Projection. Pick PRODUCT_ATTR_XXX in your schema. Map
+   PRODUCT, PRODUCT_NAME, PRODUCT_CATEGORY, DIVISION, COLOR, PRODUCT_GROUP and
+   INTERNAL_PRICE. Exclude PRICE.
+3. In Semantics → Columns mark PRODUCT as Key. Keep the seven fields as attributes.
+   Save, activate and preview. The reference sample had 105 products. Run 05 to check
+   for duplicate product IDs.
+
+C. Sales cube
+-------------
+
+1. New Calculation View → SALES_CUBE_CV_XXX, label Sales XXX. Choose CUBE and tick
+   With Star Join. Look for Star Join under Semantics.
+2. Add a Projection below Star Join. Add the populated SALES_XXX in GBI_XXX to
+   Projection_1. Map all 12 fields except DAY. The 11 outputs must still include
+   CUSTOMER_NUMBER and PRODUCT.
+3. Choose Projection_1 → Calculated Columns → +. Name it NET_REVENUE, type DECIMAL,
+   length 17, scale 2. Paste file 02 in Value. For example 76.13 minus 2.28 should
+   give 73.85.
+4. Connect Projection_1 to Star Join. On Star Join use + to add both activated
+   dimension views. In Join Definition drag both lines from the sales projection, one
+   to each dimension. Choose Referential on each line as in the exercise.
+
+Sales input    /    Dimension input
+CUSTOMER_NUMBER    /    CUSTOMER_DIM_CV_XXX → CUSTOMER_NUMBER
+PRODUCT    /    PRODUCT_DIM_CV_XXX → PRODUCT
+
+Use the actual PRODUCT field even if the instructions say PRODUCT_NUMBER. In Star Join
+→ Mapping pass the ten remaining private outputs. Remove only duplicate private
+outputs such as CUSTOMER_NUMBER_1 and PRODUCT_1. Keep the two join keys in the lower
+projection. The dimensions supply the shared fields.
+
+5. Open Semantics → Columns → Private. Use the Type dropdown for each row.
+
+Role    /    Fields
+Attributes    /    YEAR, MONTH, ORDER_NUMBER, ORDER_ITEM, UNIT_OF_MEASURE, CURRENCY
+Measures with SUM    /    SALES_QUANTITY, REVENUE, DISCOUNT, NET_REVENUE
+
+6. Save. Wait for successful activation. Select the calculation view tab and choose
+   Run / Data Preview. File 06 is an alternative SQL preview.
+7. Compare 07 and 08 by currency. If any amounts differ, check unmatched keys and
+   duplicate current dimension rows before reporting totals. A 1,000-row preview is
+   only a display limit.
+
+Diagnose the common errors
+--------------------------
+
+- No measure defined. Recheck the four orange measures and SUM.
+- Blank preview. In Projection_1 → Mapping, inspect both schema and object. If wrong,
+   select the source → Replace Data Source → search by table name → select your
+   populated table → review mappings → Finish. Check the projection filter. Save and
+   reopen preview.
+- Join gives more rows than sales. The same fact can match multiple dimension records.
+   Revisit 03–05. Marking a key in Semantics does not remove duplicates.
+- Run disabled. Save, check the latest activation message and return to the model
+   file. Use 06 if the preview toolbar stays disabled.
+
+Check your result
+-----------------
+
+Show the examiner
+
+Show the two lookup joins, the product key, two star-join lines, ten private fields,
+four measures and a populated cube. Reconcile the totals before relying on them.
+
+If it goes wrong
+
+Do not replace a populated local source with a remote CSV when the agent is offline.
+Check which object the latest error names.
+
+How to explain it
+
+Dimensions describe who and what. The sales projection supplies the numbers. YEAR and
+MONTH group records and should never be summed.
+
+Related walkthroughs
+
+- M1 T4 · Create and populate customer, product and sales tables
+
+FILES BESIDE THIS GUIDE
+code/00-check-tables.txt
+    SQL Console
+code/01-customer-filter.txt
+    Customer Projection_1 → Filter Expression
+code/02-net-revenue.txt
+    Sales Projection_1 → Calculated Columns → Value
+code/03-duplicate-customers.txt
+    SQL Console
+code/04-inspect-customer-6000.txt
+    SQL Console
+code/05-duplicate-products.txt
+    SQL Console
+code/06-preview-cube.txt
+    SQL Console
+code/07-source-revenue.txt
+    SQL Console
+code/08-cube-revenue.txt
+    SQL Console
+
+Open REFER_PDF.txt in this folder for source filenames and page numbers.
+
+
+==============================================================================
+
+FOLDER    M3/T4-cube-odata
+M3 T4 · Expose a calculation view through OData
+-----------------------------------------------
+
+Curriculum 2 · Native Development
+
+Read a sales cube through an endpoint. The demo cube can be used independently of a
+personal cube when the question permits.
+
+How the question may be asked
+-----------------------------
+
+- Create an OData service using a calculation view.
+- Expose Sales, generate a key and return the top five customers by revenue.
+
+Steps
+-----
+
+1. Open Editor → your student package → UI5App → models → GBI.xsodata. If you have no
+   app yet, complete M3 T1 first. Save a copy of existing work.
+2. Choose one service definition. File 01 is the basic handout version with Products,
+   Customers and Sales. File 02 is the complete extended version with SalesOrders too.
+   File 03 is for a question that specifically asks for your own activated cube. Never
+   concatenate service blocks.
+3. Paste the chosen definition into a fresh .xsodata file, or merge the required
+   endpoints inside the existing braces. Keep access controls in place and use GET
+   only.
+4. Save and read the latest activation message. Right-click the service file → Open
+   OData Explorer → Sales. Check the generated ID, a customer and revenue.
+5. Click Run. On the service root append 04 for five sample rows, then return to the
+   root and try 05 to sort the selected customer and revenue fields. File 06 uses the
+   extra SalesOrders endpoint in version 02 and selects 2007.
+6. The URL encodes spaces as %20. Check the metadata if a property is unknown. When
+   comparing totals, use one currency or include currency in the grouping.
+
+Read the syntax
+---------------
+
+- A table service uses a schema and a table. A view service uses a repository
+   reference such as gbi-demo.WebIDE::GBI_DEMO_SALES_CUBE_CV.
+- keys generate local "ID" gives the returned rows a local identifier.
+- aggregates always groups measures by the attributes requested. The SalesOrders
+   extension restricts the columns and declares sums explicitly.
+- In a SQL preview the activated cube appears under _SYS_BIC with a slash. Use the
+   repository reference in the service definition.
+
+Check your result
+-----------------
+
+Show the examiner
+
+Show Sales rows from the endpoint, then demonstrate one URL query. The service root
+alone does not verify aggregation.
+
+If it goes wrong
+
+If the aggregate version fails, check the deployed view name, key clause and
+semicolon. A GET that works without the requested aggregate clause proves connectivity
+only. The full aggregate variants need a lab check.
+
+How to explain it
+
+OData makes data from a model available through a URL. Explorer is a client for
+testing that URL.
+
+Related walkthroughs
+
+- M3 T1 · Publish the product table as an OData service
+- M3 T3 · Build customer and product dimensions and a sales cube
+
+FILES BESIDE THIS GUIDE
+code/01-basic-GBI.xsodata.txt
+    Editor → GBI.xsodata, basic
+code/02-extended-GBI.xsodata.txt
+    Editor → GBI.xsodata, extended
+code/03-Own_cube_example.xsodata.txt
+    Editor → Own_cube_example.xsodata
+code/04-sales.txt
+    Browser → append to the service URL
+code/05-top-customers.txt
+    Browser → append to the service URL
+code/06-filter-year.txt
+    Browser → append to the service URL
+
+Open REFER_PDF.txt in this folder for source filenames and page numbers.

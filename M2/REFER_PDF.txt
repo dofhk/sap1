@@ -1,0 +1,45 @@
+Page numbers count the first PDF page as 1. Open paths beginning References/ from the
+repository root. For a URL, open it in a browser. In GitHub use Download raw file if
+the PDF preview does not load.
+
+M2 TASK 1    Explore a graph and filter suppliers
+Curriculum 6 — Graph Processing
+
+Curriculum 6 — Graph Processing
+File    01_Introduction_to_Graph_Processing_Chapter_01_Introduction_to_Graphs_Exercise_en.pdf
+Pages   4–8
+Focus   Exercise 2. Visualization pp. 4–6, filter pp. 7–8. Optional taxonomy warm-up pp. 1–3.
+Open    References/C6/01_Introduction_to_Graph_Processing_Chapter_01_Introduction_to_Graphs_Exercise_en.pdf
+
+==============================================================================
+
+M2 TASK 2    Trace rubber to a finished tyre
+Curriculum 6 — Graph Processing
+
+Curriculum 6 — Graph Processing
+File    03_Introduction_to_Graph_Processing_Chapter_02_Graph_Processing_on_SAP_HANA_Exercise_en.pdf
+Pages   1–3
+Focus   Exercise 3. The start and target fields are on p. 2. Result and Clear Color are on p. 3.
+Open    References/C6/03_Introduction_to_Graph_Processing_Chapter_02_Graph_Processing_on_SAP_HANA_Exercise_en.pdf
+
+==============================================================================
+
+M2 TASK 3    Find the components of a Touring Seat Kit
+Curriculum 6 — Graph Processing
+
+Curriculum 6 — Graph Processing
+File    03_Introduction_to_Graph_Processing_Chapter_02_Graph_Processing_on_SAP_HANA_Exercise_en.pdf
+Pages   4–6
+Focus   Exercise 4. Settings pp. 5–6 and result p. 6.
+Open    References/C6/03_Introduction_to_Graph_Processing_Chapter_02_Graph_Processing_on_SAP_HANA_Exercise_en.pdf
+
+==============================================================================
+
+M2 TASK 4    Identify supplies affected by a disruption in China
+Curriculum 6 — Graph Processing
+
+Curriculum 6 — Graph Processing
+File    03_Introduction_to_Graph_Processing_Chapter_02_Graph_Processing_on_SAP_HANA_Exercise_en.pdf
+Pages   7–9
+Focus   Exercise 5. V1 and V2 on p. 8, operations and results on p. 9.
+Open    References/C6/03_Introduction_to_Graph_Processing_Chapter_02_Graph_Processing_on_SAP_HANA_Exercise_en.pdf
